@@ -212,8 +212,48 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .formula { font-family: var(--mono); background: rgba(5, 18, 28, 0.85); border: 1px solid var(--holo-edge); color: var(--holo-hud); border-radius: 8px;
   padding: 10px 12px; margin-top: 10px; font-size: 0.85rem; overflow-x: auto; }
 
+/* ---------- backend */
+.arch { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 16px; align-items: start; }
+.arch-detail { position: sticky; top: 16px; }
+.band-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.band-head h3 { margin: 0; color: var(--holo-hud); }
+.band-head span { font: 0.68rem var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--holo-dim); }
+.band-runner { border: 1px dashed var(--holo-edge-hi); border-radius: 10px; padding: 10px 12px; }
+.stage-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px 22px; }
+.band-engine .stage-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.stage { position: relative; text-align: left; display: flex; flex-direction: column; gap: 3px; min-width: 0;
+  background: rgba(8, 30, 44, 0.6); border: 1px solid var(--holo-edge); border-radius: 9px; padding: 9px 11px; color: var(--text-primary); cursor: pointer; }
+.stage:hover { border-color: var(--holo-edge-hi); }
+.stage:focus-visible { outline: 2px solid var(--holo-hud); outline-offset: 2px; }
+.stage.on { border-color: var(--holo-hud); box-shadow: 0 0 18px -6px var(--holo-glow), inset 0 0 0 1px var(--holo-hud); }
+.stage-no { font: 700 0.7rem var(--mono); color: var(--holo-hud); letter-spacing: 0.1em; }
+.stage-name { font-weight: 600; font-size: 0.9rem; overflow-wrap: anywhere; }
+.stage-tech { font: 0.7rem var(--mono); color: var(--holo-dim); overflow-wrap: anywhere; }
+/* flow arrows between engine stages in the same row */
+.band-engine .stage:not(:nth-child(4n)):not(:last-child)::after { content: '›'; position: absolute; right: -17px; top: 50%;
+  transform: translateY(-50%); color: var(--holo-hud); font: 700 1.1rem var(--mono); text-shadow: 0 0 10px var(--holo-glow); }
+.band-engine .stage[data-id="dashtables"] { border-style: dashed; }
+.band-link { display: flex; justify-content: center; padding: 8px 0; }
+.band-link span { font: 0.66rem var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--holo-dim); }
+.band-link span::before { content: '↓  '; color: var(--holo-hud); }
+.detail-kicker { margin: 0; font: 0.66rem var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--holo-dim); }
+.detail-name { margin: 4px 0 2px; font: 700 1.1rem var(--mono); letter-spacing: 0.04em; text-transform: none; color: var(--holo-hud); text-shadow: 0 0 14px var(--holo-glow); }
+.detail-tech { margin: 0 0 10px; font: 0.74rem var(--mono); color: var(--text-secondary); }
+.detail-list { margin: 0; }
+.detail-list dt { font: 0.66rem var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--holo-dim); margin-top: 10px; }
+.detail-list dd { margin: 3px 0 0; font-size: 0.88rem; line-height: 1.5; }
+.rules { margin: 0; padding-left: 18px; font-size: 0.88rem; line-height: 1.55; }
+.rules li + li { margin-top: 6px; }
+.rules b { color: var(--holo-hud); }
+@media (prefers-reduced-motion: no-preference) {
+  .band-engine .stage::after { animation: flow 2.4s ease-in-out infinite; }
+  @keyframes flow { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+}
+
 /* ---------- phone */
 @media (max-width: 1100px) {
+  .arch { grid-template-columns: 1fr; }
+  .arch-detail { position: static; }
   .hero { grid-template-columns: 1fr 1fr; }
   .hero .hero-centre { grid-column: 1 / -1; order: -1; }
 }
@@ -236,4 +276,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
   .root-row { grid-template-columns: 1fr 1fr; }
   .root-row .kids { grid-column: 1 / -1; }
   .factor-grid { grid-template-columns: 1fr 1fr; }
+  .band-engine .stage-row { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .band-engine .stage::after { display: none; }
+  .stage-row { grid-template-columns: 1fr 1fr; gap: 10px; }
 }

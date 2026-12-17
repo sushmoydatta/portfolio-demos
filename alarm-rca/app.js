@@ -7,8 +7,9 @@ import * as radar from './views/radar.js';
 import * as report from './views/report.js';
 import * as ask from './views/ask.js';
 import * as how from './views/how.js';
+import * as backend from './views/backend.js';
 
-const VIEWS = { overview, validator, radar, report, ask, how };
+const VIEWS = { overview, validator, radar, report, ask, how, backend };
 const FILES = ['meta', 'overview', 'patterns', 'roots', 'anomalies', 'walkthrough', 'incidents'];
 const el = document.getElementById('view');
 

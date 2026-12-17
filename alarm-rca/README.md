@@ -68,7 +68,9 @@ each card shows how many sites the spike came from, so a one-site burst is easy 
 
 Overview (command-centre hero: top root cause, a 3D incident cascade, the critical spike and the four score
 factors) · Pattern Validator · Anomaly Radar · Root-cause report (with a CSV of the latest day's roots)
-· Ask the engine (demo) · How it works (one incident traced through every stage).
+· Ask the engine (demo) · How it works (one incident traced through every stage) · Backend (a clickable map
+of the real backend: scheduled runner, the eight engine stages and the serving layer, each with what it does,
+reads, writes and how it stays safe to re-run).
 
 The 3D cascade is the real tool's incident drill-down drawn in depth: the root on top, the alarms it caused
 in layers below, time running left to right. `data/incidents.json` holds one example incident per confident

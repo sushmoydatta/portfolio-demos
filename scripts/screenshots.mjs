@@ -23,6 +23,7 @@ const ROUTES = {
     ['report', '#/report'],
     ['ask', '#/ask', async (p) => { await p.click('.examples button:nth-child(4)'); await p.fill('#q', 'why is AC suply lst a root'); await p.click('.ask-box .btn'); }],
     ['how', '#/how', async (p) => { for (let i = 0; i < 4; i++) await p.click('#next'); }],
+    ['backend', '#/backend?stage=incidents'],
   ],
 };
 const SIZES = [[1440, 900], [390, 844]];
