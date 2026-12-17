@@ -1,0 +1,33 @@
+# Private material: real-work notes, references and term lists. Never published.
+/notes/
+
+# Office files, databases and archives never belong in this public repo.
+*.xlsx
+*.xls
+*.xlsm
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.pdf
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Secrets and local settings
+.env
+.env.*
+.claude/settings.local.json
+
+# Tooling
+node_modules/
+.DS_Store
+Thumbs.db
+tmp/
+.cache/

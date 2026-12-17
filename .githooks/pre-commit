@@ -1,0 +1,3 @@
+#!/bin/sh
+# Blocks the commit if anything private is staged. See scripts/privacy-scan.mjs and CLAUDE.md.
+exec node scripts/privacy-scan.mjs --staged

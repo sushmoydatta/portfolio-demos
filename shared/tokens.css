@@ -1,0 +1,59 @@
+/* Shared design tokens for the portfolio demos: one calm dark theme.
+   Categorical slots follow a validated colour-blind-safe order (dark steps); domains map to slots in
+   fixed order so a domain keeps its colour on every chart and in every demo. */
+:root {
+  color-scheme: dark;
+  --page: #0e1116;
+  --surface-1: #161a20;
+  --surface-2: #1d222a;
+  --surface-3: #262c36;
+  --border: rgba(255, 255, 255, 0.09);
+  --text-primary: #eceff3;
+  --text-secondary: #9aa3ae;
+  --text-muted: #6f7884;
+  --grid: #2a3039;
+  --axis: #48505c;
+  --accent: #338ced;
+  --accent-soft: rgba(51, 140, 237, 0.14);
+
+  --series-1: #338ced; /* blue */
+  --series-2: #e76624; /* orange */
+  --series-3: #00a888; /* aqua */
+  --series-4: #d28e05; /* yellow */
+  --series-5: #e24d8b; /* magenta */
+  --series-6: #0aac23; /* green */
+
+  /* Network domains → fixed slots */
+  --d-radio: var(--series-1);
+  --d-power: var(--series-2);
+  --d-transport: var(--series-3);
+  --d-core: var(--series-4);
+  --d-perf: var(--series-5);
+  --d-oss: var(--series-6);
+  --d-noise: #6b7280;
+  --d-other: #8b8f97;
+
+  /* Status (reserved, always with a label) */
+  --status-good: #0aac23;
+  --status-warning: #fbb315;
+  --status-serious: #f18a59;
+  --status-critical: #dc3c3d;
+
+  /* Holo Glass theme layer (used by shared/holo.css). --holo-glass-solid is the darkest panel surface:
+     every text ink is contrast-tested against it (tests/shared/contrast.test.mjs). */
+  --holo-page: #050b12;
+  --holo-page-hi: #0c2a3a;
+  --holo-glass: rgba(10, 40, 58, 0.45);
+  --holo-glass-solid: #0c1622;
+  --holo-edge: rgba(0, 220, 255, 0.22);
+  --holo-edge-hi: rgba(0, 220, 255, 0.5);
+  --holo-glow: rgba(52, 228, 255, 0.35);
+  --holo-hud: #34e4ff;
+  --holo-dim: #6fa3b6;
+  --holo-ok: #3cf0a2;
+
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --radius: 10px;
+  --gap: 16px;
+}

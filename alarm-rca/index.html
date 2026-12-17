@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alarm Root-Cause Engine</title>
+  <meta name="description" content="Portfolio demo: a multi-domain alarm correlation and root-cause engine, shown on invented data.">
+  <meta name="theme-color" content="#050b12">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../shared/tokens.css">
+  <link rel="stylesheet" href="../shared/holo.css">
+  <link rel="stylesheet" href="styles.css">
+  <!-- The one external script: three.js, pinned and integrity-checked, loaded only when the 3D cascade is shown.
+       The minified entry imports ./three.core.js; the second mapping swaps in the minified core. -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.min.js",
+      "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.core.js": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.core.min.js"
+    },
+    "integrity": {
+      "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.min.js": "sha384-9bdc/m98xZLhaPIxVG2gNC2aYWzhRmURsrQYkzArHqsLSVeeqWmrumq2FsPRnJEB",
+      "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.core.min.js": "sha384-3j9YQEXY3lwfCB0T8j+4Y3dnA7/9TTX6SzmSRyT9wMgAxNYsftvmGtTZt1QQVmyH"
+    }
+  }
+  </script>
+</head>
+<body class="holo">
+  <header class="top">
+    <div class="hud-bar holo-panel">
+      <a class="back" href="https://sushmoydatta.github.io/">← Portfolio</a>
+      <div class="brand">
+        <h1><span class="logo" aria-hidden="true">◢</span> ALARM ROOT-CAUSE ENGINE</h1>
+        <p class="sub">Northwind Mobile · Valdoria <span class="badge">Demo · invented data</span></p>
+      </div>
+      <p class="hud-status" id="hud-status" aria-live="polite"></p>
+    </div>
+    <nav class="tabs" aria-label="Views">
+      <a href="#/overview" data-route="overview">Overview</a>
+      <a href="#/validator" data-route="validator">Pattern Validator</a>
+      <a href="#/radar" data-route="radar">Anomaly Radar</a>
+      <a href="#/report" data-route="report">Report</a>
+      <a href="#/ask" data-route="ask">Ask <span class="pill">demo</span></a>
+      <a href="#/how" data-route="how">How it works</a>
+    </nav>
+  </header>
+
+  <section id="start-here" class="start-here holo-panel" hidden>
+    <div class="sh-head">
+      <strong class="hud-label">Start here</strong>
+      <span class="muted">Three clicks show what the engine does.</span>
+      <button type="button" class="link" id="sh-close" aria-label="Hide start here">Hide</button>
+    </div>
+    <ol>
+      <li><a href="#/validator?focus=top"><b>1 · Top root cause</b> The engine learned which alarm starts the most cascades, and which alarms follow it.</a></li>
+      <li><a href="#/validator?focus=top&amp;hint=keep"><b>2 · Teach it</b> Keep or Remove a learned link; the ranking changes, as it did for engineers using the real tool.</a></li>
+      <li><a href="#/radar?focus=critical"><b>3 · Catch a spike</b> One alarm jumped far above its normal level for that hour of the day.</a></li>
+    </ol>
+  </section>
+
+  <main id="view" tabindex="-1"><p class="loading">Loading…</p></main>
+
+  <footer class="foot">
+    Portfolio demo with invented data. Northwind Mobile, Valdoria and every site and alarm here are fictional.
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

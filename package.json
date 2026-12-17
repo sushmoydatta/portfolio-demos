@@ -1,0 +1,14 @@
+{
+  "name": "portfolio-demos",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "gen:alarm-rca": "node scripts/gen-alarm-rca.mjs",
+    "serve": "node scripts/serve.mjs",
+    "shots": "node scripts/screenshots.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.0"
+  }
+}

@@ -1,0 +1,106 @@
+/* Holo Glass: the shared command-centre theme for the telecom demos. Load after tokens.css.
+   Original design: deep navy, blueprint grid, translucent glass panels with cyan edges and bracket corners,
+   monospaced HUD readouts. Every animation lives inside prefers-reduced-motion: no-preference, and the
+   3D lean only applies on wide screens with a real hover pointer. Charts stay flat. */
+
+body.holo {
+  background:
+    linear-gradient(transparent 70%, rgba(0, 220, 255, 0.05)),
+    repeating-linear-gradient(90deg, rgba(0, 220, 255, 0.035) 0 1px, transparent 1px 64px),
+    repeating-linear-gradient(0deg, rgba(0, 220, 255, 0.035) 0 1px, transparent 1px 64px),
+    radial-gradient(ellipse at 50% -10%, var(--holo-page-hi) 0%, var(--holo-page) 62%);
+  background-color: var(--holo-page);
+}
+/* Faint scan lines over the whole page, never catching the pointer. */
+body.holo::after {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 50;
+  background: repeating-linear-gradient(0deg, transparent 0 3px, rgba(0, 220, 255, 0.018) 3px 4px);
+}
+
+/* ---- glass panel with bracket corners */
+.holo-panel {
+  position: relative;
+  background: var(--holo-glass);
+  border: 1px solid var(--holo-edge);
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.3), 0 22px 50px -24px rgba(0, 200, 255, 0.3), inset 0 0 34px -14px var(--holo-glow);
+}
+.holo-panel::before, .holo-panel::after {
+  content: ""; position: absolute; width: 14px; height: 14px; border: 2px solid var(--holo-hud); opacity: 0.85; pointer-events: none;
+}
+.holo-panel::before { top: -1px; left: -1px; border-right: 0; border-bottom: 0; border-top-left-radius: 12px; }
+.holo-panel::after { bottom: -1px; right: -1px; border-left: 0; border-top: 0; border-bottom-right-radius: 12px; }
+
+/* ---- 3D stage: side panels lean in, straighten on hover or focus */
+.holo-stage { perspective: 1400px; }
+.holo-stage > * { transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.5s; }
+@media (hover: hover) and (min-width: 900px) {
+  .holo-stage { transform-style: preserve-3d; }
+  .holo-stage > .lean-l { transform: rotateY(8deg) translateZ(-8px); transform-origin: right center; }
+  .holo-stage > .lean-r { transform: rotateY(-8deg) translateZ(-8px); transform-origin: left center; }
+  .holo-stage > .lean-l:hover, .holo-stage > .lean-r:hover,
+  .holo-stage > .lean-l:focus-within, .holo-stage > .lean-r:focus-within { transform: rotateY(0) translateZ(16px); }
+}
+
+/* ---- HUD type */
+.hud-label { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--holo-dim); }
+.hud-read { font-family: var(--mono); color: var(--holo-hud); }
+.hud-big { font-size: 1.45rem; font-weight: 700; color: #fff; text-shadow: 0 0 18px var(--holo-glow); margin: 4px 0 2px; line-height: 1.2; }
+.hud-status { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.12em; color: var(--holo-dim); }
+.hud-status em { font-style: normal; color: var(--holo-ok); }
+.hud-status .live::before { content: "●"; margin-right: 6px; color: var(--holo-ok); }
+.hud-kv { display: flex; justify-content: space-between; gap: 12px; font-family: var(--mono); font-size: 0.8rem; padding: 5px 0; border-bottom: 1px dashed var(--holo-edge); }
+.hud-kv b { color: var(--holo-hud); font-weight: 600; }
+
+/* ---- radar sweep (decoration only: aria-hidden) */
+.sweep-wrap {
+  position: relative; width: 132px; height: 132px; margin: 8px auto; border-radius: 50%; border: 1px solid var(--holo-edge);
+  background: radial-gradient(circle, transparent 0 32%, var(--holo-edge) 32.5% 33%, transparent 33.5% 65%, var(--holo-edge) 65.5% 66%, transparent 66.5%),
+    linear-gradient(90deg, transparent 49.6%, var(--holo-edge) 49.6% 50.4%, transparent 50.4%),
+    linear-gradient(0deg, transparent 49.6%, var(--holo-edge) 49.6% 50.4%, transparent 50.4%);
+}
+.sweep-wrap .sweep { position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 0deg, var(--holo-glow), transparent 25%); }
+.sweep-wrap .blip { position: absolute; width: 9px; height: 9px; border-radius: 50%; background: var(--status-critical); box-shadow: 0 0 12px var(--status-critical); top: 30%; left: 62%; }
+
+/* ---- gauge row */
+.gauges { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.gauge { display: flex; align-items: center; gap: 12px; padding: 12px 14px; }
+.gauge .v { font: 700 1.05rem var(--mono); color: #fff; }
+.gauge .hud-label { display: block; }
+.gauge small { display: block; color: var(--text-muted); font-size: 0.72rem; }
+@media (max-width: 900px) { .gauges { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* ---- 3D cascade component (shared/cascade3d.js) */
+.c3d { position: relative; width: 100%; height: 340px; border-radius: 10px; overflow: hidden; touch-action: pan-y;
+  background: radial-gradient(ellipse at 50% 40%, rgba(0, 220, 255, 0.08), transparent 70%); }
+.c3d canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; }
+.c3d canvas:active { cursor: grabbing; }
+.c3d .c3d-flat { position: absolute; inset: 0; display: flex; align-items: center; }
+.c3d .c3d-flat svg { width: 100%; height: 100%; }
+.c3d[data-mode="3d"] .c3d-flat { display: none; }
+.c3d .c3d-labels { position: absolute; inset: 0; pointer-events: none; }
+.c3d .c3d-label {
+  position: absolute; left: 0; top: 0; pointer-events: auto; white-space: nowrap;
+  font: 600 0.72rem var(--font); color: var(--text-primary); background: rgba(5, 11, 18, 0.72); border: 1px solid var(--holo-edge);
+  border-radius: 4px; padding: 2px 6px; cursor: default;
+}
+.c3d .c3d-label small { font-family: var(--mono); color: var(--holo-dim); margin-left: 6px; font-weight: 400; }
+.c3d .c3d-label.root { border-color: var(--holo-hud); color: #fff; }
+.c3d .c3d-label:focus-visible { outline: 2px solid var(--holo-hud); outline-offset: 2px; }
+.c3d .c3d-tip { position: absolute; pointer-events: none; z-index: 2; max-width: 260px; font-size: 0.76rem; line-height: 1.4; color: var(--text-primary);
+  background: var(--holo-glass-solid); border: 1px solid var(--holo-edge-hi); border-radius: 6px; padding: 6px 8px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5); }
+.c3d .c3d-axis { position: absolute; left: 10px; bottom: 8px; font: 0.66rem var(--mono); letter-spacing: 0.12em; color: var(--holo-dim); pointer-events: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+@media (max-width: 900px) { .c3d { height: 280px; } }
+
+/* ---- motion (only when the reader has not asked for less) */
+@media (prefers-reduced-motion: no-preference) {
+  .sweep-wrap .sweep { animation: holo-spin 3.2s linear infinite; }
+  .sweep-wrap .blip, .hud-status .live::before { animation: holo-blink 1.3s infinite; }
+  body.holo:not(.booted) main > * { opacity: 0; transform: translateY(8px); }
+  body.holo.booted main > * { transition: opacity 0.6s ease, transform 0.6s ease; }
+  .holo-glow-pulse { animation: holo-glow 2.6s ease-in-out infinite; }
+}
+@keyframes holo-spin { to { transform: rotate(360deg); } }
+@keyframes holo-blink { 50% { opacity: 0.35; } }
+@keyframes holo-glow { 50% { box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.3), 0 22px 50px -24px rgba(0, 200, 255, 0.5), inset 0 0 44px -10px var(--holo-glow); } }
