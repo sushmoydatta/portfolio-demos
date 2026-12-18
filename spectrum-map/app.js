@@ -51,9 +51,10 @@ async function load() {
 
 function buildNav() {
   const nav = document.getElementById('nav');
-  nav.innerHTML = ['Original', 'Extended'].map((g) => `<div class="navgroup"><span class="navgroup-label">${g}</span><div class="tabs">${
-    VIEWS.map((v, i) => [v, i]).filter(([v]) => v.group === g)
-      .map(([v, i]) => `<a href="#/${v.id}" data-route="${v.id}">${i + 1}. ${escapeHtml(v.mod.title)}</a>`).join('')}</div></div>`).join('');
+  const SHORT = { overview: 'Overview', bandplan: 'Band plan', compare: 'Comparison', timeline: 'Timeline', register: 'Register',
+    reference: 'Reference', carriers: 'Carriers', scenarios: 'Scenarios', sources: 'Sources' };
+  nav.innerHTML = `<div class="tabs">${VIEWS.map((v, i) =>
+    `<a href="#/${v.id}" data-route="${v.id}" title="${escapeHtml(v.mod.title)}">${i + 1}. ${escapeHtml(SHORT[v.id] || v.mod.title)}</a>`).join('')}</div>`;
 }
 
 async function main() {

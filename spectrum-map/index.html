@@ -16,16 +16,18 @@
 .mast-top { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: space-between; }
 .mast-top h1 { margin: 0; font-size: 1.25rem; }
 .mast-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-.badge { font: 600 11px var(--font-mono); letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--ink); padding: 2px 7px; }
-.navgroups { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 10px; }
-.navgroup { min-width: 0; max-width: 100%; }
-.navgroup .tabs { margin: 0; }
-.navgroup-label { font: 600 11px var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); display: block; margin-bottom: 2px; }
+.mast-title { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+.mast-back { white-space: nowrap; }
+#rev-stamp[hidden] { display: none; }
+.navbar { margin-top: 10px; }
+.navbar .tabs { margin: 0; scrollbar-width: none; }
+.navbar .tabs a { padding: 7px 12px; letter-spacing: .06em; }
+.navbar .tabs::-webkit-scrollbar { display: none; }
 .save-ind { font: 11px var(--font-mono); color: var(--ink-soft); }
 .src-ref { font: 11px var(--font-mono); margin-right: 2px; }
 .src-missing { color: var(--stamp-red); }
 #view .sheet-head p { margin: 0; }
-.toolbar { display: flex; flex-wrap: wrap; gap: 6px 8px; margin-top: 10px; align-items: center; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .toolbar a.btn { text-decoration: none; display: inline-block; }
 </style>
 </head>
@@ -33,33 +35,34 @@
 <div class="page">
   <header class="masthead">
     <div class="mast-top">
-      <h1>Spectrum Planner — Bangladesh</h1>
+      <div class="mast-title">
+        <h1>Spectrum Planner — Bangladesh</h1>
+        <span class="stamp" id="rev-stamp" hidden>…</span>
+      </div>
       <div class="mast-tools">
-        <span class="badge">Rebuilt and extended</span>
-        <span class="stamp" id="rev-stamp">…</span>
         <span class="save-ind" id="save-ind" aria-live="polite"></span>
-        <a href="https://sushmoydatta.github.io/">← Portfolio</a>
+        <div class="toolbar" role="toolbar" aria-label="Tools">
+          <a class="btn btn-primary" id="present-link" href="#/present?step=1">Present</a>
+          <div class="menu" data-menu>
+            <button type="button" class="btn" id="menu-data-btn" aria-expanded="false" aria-controls="menu-data">Data</button>
+            <div class="menu-list" id="menu-data" hidden>
+              <button type="button" class="btn" id="import-btn">Import data</button>
+              <button type="button" class="btn" id="template-btn">Download data template</button>
+            </div>
+          </div>
+          <div class="menu menu--end" data-menu>
+            <button type="button" class="btn" id="menu-print-btn" aria-expanded="false" aria-controls="menu-print">Print</button>
+            <div class="menu-list" id="menu-print" hidden>
+              <button type="button" class="btn" id="print-btn">This sheet</button>
+              <button type="button" class="btn" id="print-summary-btn">Summary pack</button>
+              <button type="button" class="btn" id="print-all-btn">Full pack (all sheets)</button>
+            </div>
+          </div>
+        </div>
+        <a class="mast-back" href="https://sushmoydatta.github.io/">← Portfolio</a>
       </div>
     </div>
-    <nav class="navgroups" id="nav" aria-label="Views"></nav>
-    <div class="toolbar" role="toolbar" aria-label="Tools">
-      <a class="btn btn-primary" id="present-link" href="#/present?step=1">Present</a>
-      <div class="menu" data-menu>
-        <button type="button" class="btn" id="menu-data-btn" aria-expanded="false" aria-controls="menu-data">Data</button>
-        <div class="menu-list" id="menu-data" hidden>
-          <button type="button" class="btn" id="import-btn">Import data</button>
-          <button type="button" class="btn" id="template-btn">Download data template</button>
-        </div>
-      </div>
-      <div class="menu menu--end" data-menu>
-        <button type="button" class="btn" id="menu-print-btn" aria-expanded="false" aria-controls="menu-print">Print</button>
-        <div class="menu-list" id="menu-print" hidden>
-          <button type="button" class="btn" id="print-btn">This sheet</button>
-          <button type="button" class="btn" id="print-summary-btn">Summary pack</button>
-          <button type="button" class="btn" id="print-all-btn">Full pack (all sheets)</button>
-        </div>
-      </div>
-    </div>
+    <nav class="navbar" id="nav" aria-label="Views"></nav>
   </header>
   <div class="vh" id="live-note" role="status" aria-live="polite"></div>
   <div id="banners"></div>

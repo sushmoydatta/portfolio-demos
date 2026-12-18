@@ -310,7 +310,7 @@ table.register.disc td, table.register.disc th, table.register.disc td:nth-child
 .studio-table td, .studio-table th { white-space: normal; }
 
 /* ---------- 13. Presentation mode, import dialog ---------- */
-.is-present .navgroups, .is-present .toolbar { display: none; }
+.is-present .navbar, .is-present .toolbar { display: none; }
 .present { margin: 0 0 14px; }
 .present-top { background: var(--paper); border: 2px solid var(--ink); padding: 10px 14px; margin: 12px 0; }
 .present-bar { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; margin-bottom: 8px; }
