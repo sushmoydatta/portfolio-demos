@@ -26,6 +26,16 @@ const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const terms = readFileSync(termsFile, 'utf8').split(/\r?\n/).map((l) => l.trim()).filter((l) => l && !l.startsWith('#'))
   .map((t) => ({ t, re: new RegExp(t.length <= 4 ? `(?<![A-Za-z0-9])${esc(t)}(?![A-Za-z0-9])` : esc(t), 'i') }));
 
+// ---------- owner-approved public-data exception (CLAUDE.md §1, rule 11)
+// spectrum-map uses real, public, cited spectrum data. Names listed in spectrum-map/PUBLIC_NAMES.txt are
+// allowed ONLY in files inside these paths; everywhere else every term stays forbidden.
+const PUBLIC_SCOPE = [/^spectrum-map\//, /^tests\/spectrum-map\//, /^docs\/superpowers\/(specs|plans)\/[^/]*spectrum-map[^/]*\.md$/];
+const publicFile = join(ROOT, 'spectrum-map', 'PUBLIC_NAMES.txt');
+const publicNames = new Set(existsSync(publicFile)
+  ? readFileSync(publicFile, 'utf8').split(/\r?\n/).map((l) => l.trim().toLowerCase()).filter((l) => l && !l.startsWith('#'))
+  : []);
+const allowedIn = (path, term) => PUBLIC_SCOPE.some((r) => r.test(path)) && publicNames.has(term.toLowerCase());
+
 // ---------- which files
 const list = (cmd) => execSync(cmd, { cwd: ROOT, encoding: 'utf8' }).split(/\r?\n/).filter(Boolean);
 const files = mode === 'all'
@@ -55,7 +65,7 @@ for (const f of files) {
   }
   const text = buf.toString('utf8');
   if (p === 'scripts/privacy-scan.mjs') continue;       // this file talks about the rules, not data
-  for (const { t, re } of terms) if (re.test(text)) fail(f, `contains a forbidden term ("${t}")`);
+  for (const { t, re } of terms) if (re.test(text) && !allowedIn(p, t)) fail(f, `contains a forbidden term ("${t}")`);
   for (const m of text.matchAll(/(?<![\d.])(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})(?![\d.])/g)) {
     const ip = m[0];
     if (m.slice(1).some((x) => +x > 255)) continue;     // not an IP (e.g. a version or a date)

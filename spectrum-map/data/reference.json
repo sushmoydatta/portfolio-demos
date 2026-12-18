@@ -1,0 +1,206 @@
+{
+  "itu": [
+    {
+      "id": "VLF",
+      "number": 4,
+      "name": "Very low frequency",
+      "loHz": 3000,
+      "hiHz": 30000,
+      "label": "3–30 kHz",
+      "sources": [
+        "s-itu-v431",
+        "s-wiki-radio-spectrum"
+      ]
+    },
+    {
+      "id": "LF",
+      "number": 5,
+      "name": "Low frequency",
+      "loHz": 30000,
+      "hiHz": 300000,
+      "label": "30–300 kHz",
+      "sources": [
+        "s-itu-v431",
+        "s-wiki-radio-spectrum"
+      ]
+    },
+    {
+      "id": "MF",
+      "number": 6,
+      "name": "Medium frequency",
+      "loHz": 300000,
+      "hiHz": 3000000,
+      "label": "300–3000 kHz",
+      "sources": [
+        "s-itu-v431",
+        "s-wiki-radio-spectrum"
+      ]
+    },
+    {
+      "id": "HF",
+      "number": 7,
+      "name": "High frequency",
+      "loHz": 3000000,
+      "hiHz": 30000000,
+      "label": "3–30 MHz",
+      "sources": [
+        "s-itu-v431",
+        "s-wiki-radio-spectrum"
+      ]
+    },
+    {
+      "id": "VHF",
+      "number": 8,
+      "name": "Very high frequency",
+      "loHz": 30000000,
+      "hiHz": 300000000,
+      "label": "30–300 MHz",
+      "sources": [
+        "s-itu-v431",
+        "s-wiki-radio-spectrum"
+      ]
+    },
+    {
+      "id": "UHF",
+      "number": 9,
+      "name": "Ultra high frequency",
+      "loHz": 300000000,
+      "hiHz": 3000000000,
+      "label": "300–3000 MHz",
+      "sources": [
+        "s-itu-v431",
+        "s-wiki-radio-spectrum"
+      ]
+    },
+    {
+      "id": "SHF",
+      "number": 10,
+      "name": "Super high frequency",
+      "loHz": 3000000000,
+      "hiHz": 30000000000,
+      "label": "3–30 GHz",
+      "sources": [
+        "s-itu-v431",
+        "s-wiki-radio-spectrum"
+      ]
+    },
+    {
+      "id": "EHF",
+      "number": 11,
+      "name": "Extremely high frequency",
+      "loHz": 30000000000,
+      "hiHz": 300000000000,
+      "label": "30–300 GHz",
+      "sources": [
+        "s-itu-v431",
+        "s-wiki-radio-spectrum"
+      ]
+    },
+    {
+      "id": "THF",
+      "number": 12,
+      "name": "Tremendously high frequency (terahertz)",
+      "loHz": 300000000000,
+      "hiHz": 3000000000000,
+      "label": "300–3000 GHz",
+      "sources": [
+        "s-itu-v431",
+        "s-wiki-radio-spectrum"
+      ]
+    }
+  ],
+  "generations": [
+    {
+      "id": "2G",
+      "name": "Second generation (GSM)",
+      "designations": [
+        "GSM-900",
+        "GSM-1800 (DCS)"
+      ],
+      "tech": "gsm",
+      "bands": [
+        "900",
+        "1800"
+      ],
+      "description": "GSM runs in the 900 and 1800 MHz bands; the dataset records the 2012 renewal of 2G licences at 900/1800 MHz.",
+      "status": "standardised, in service",
+      "sources": [
+        "s-wiki-gsm",
+        "s-bdn-2012-renewal"
+      ]
+    },
+    {
+      "id": "3G",
+      "name": "Third generation (UMTS)",
+      "designations": [
+        "UMTS Band I (2100 MHz)"
+      ],
+      "tech": "umts",
+      "bands": [
+        "2100"
+      ],
+      "description": "Packet data and voice on 5 MHz carriers; Band I is the 2100 MHz paired band.",
+      "status": "standardised, in service",
+      "sources": [
+        "s-wiki-umts"
+      ]
+    },
+    {
+      "id": "4G",
+      "name": "Fourth generation (LTE)",
+      "designations": [],
+      "tech": "lte",
+      "bands": [
+        "700",
+        "900",
+        "1800",
+        "2100",
+        "2300",
+        "2600"
+      ],
+      "description": "All-IP mobile broadband; the six LTE bands shown are the dataset bands that 3GPP TS 36.101 lists, each with its B-number.",
+      "status": "standardised, in service",
+      "sources": [
+        "s-3gpp-36101",
+        "s-wiki-lte",
+        "s-tbs-2021-3500"
+      ]
+    },
+    {
+      "id": "5G",
+      "name": "Fifth generation (NR)",
+      "designations": [],
+      "tech": "nr",
+      "bands": [
+        "700",
+        "900",
+        "1800",
+        "2100",
+        "2300",
+        "2600",
+        "3500"
+      ],
+      "description": "New Radio: wider carriers and mid-band capacity. In the dataset only the 3500 MHz band (n78) is a 5G-only band, held as an experimental pilot by one operator and outside totals.",
+      "status": "standardised, early deployment",
+      "sources": [
+        "s-3gpp-38101-1",
+        "s-wiki-nr",
+        "s-tbs-2021-3500"
+      ]
+    },
+    {
+      "id": "6G",
+      "name": "Sixth generation (IMT-2030)",
+      "designations": [],
+      "tech": "future",
+      "bands": [],
+      "description": "Research / not standardised; expected around 2030. ITU-R M.2160 frames IMT for 2030 and beyond; 3GPP studies 6G in Release 20 with the first normative specifications expected in Release 21. No 6G band is allocated in the dataset.",
+      "status": "research, not standardised",
+      "sources": [
+        "s-itu-m2160",
+        "s-itu-imt2030",
+        "s-3gpp-rel20-6g"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# Public names the spectrum-map demo may use (owner decision 2026-12-17, CLAUDE.md §1 rule 11).
+# The demo shows real, public spectrum data, each figure with its public source. These names are allowed
+# only in spectrum-map/, tests/spectrum-map/ and the spectrum-map design docs; everywhere else the privacy
+# scan still forbids them. Add a name only when a public source in the dataset needs it.
+Bangladesh
+BTRC
+Grameenphone
+Grameen Telecom
+Telenor
+Robi
+Axiata
+Airtel
+Banglalink
+VEON
+Teletalk
+AONB

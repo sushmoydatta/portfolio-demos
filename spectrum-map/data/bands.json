@@ -1,0 +1,90 @@
+[
+  {
+    "id": "700",
+    "band3gpp": "B28/n28",
+    "duplex": "FDD",
+    "ul": [703, 748],
+    "dl": [758, 803],
+    "tdd": null,
+    "role": "coverage",
+    "lteWidths": [3, 5, 10, 15, 20],
+    "nrWidths": [3, 5, 10, 15, 20, 25, 30],
+    "sources": ["s-wiki-lte", "s-wiki-nr"]
+  },
+  {
+    "id": "900",
+    "band3gpp": "B8/n8",
+    "duplex": "FDD",
+    "ul": [880, 915],
+    "dl": [925, 960],
+    "tdd": null,
+    "role": "coverage",
+    "lteWidths": [1.4, 3, 5, 10],
+    "nrWidths": [5, 10, 15, 20, 25, 35],
+    "nrWidthsRestricted": [25,35],
+    "nrWidthsRestrictedNote": "Per the 5G NR frequency bands table footnotes (3GPP TS 38.101-1), the 25 and 35 MHz channel bandwidths in n8 are downlink-only; the planner does not use them for a standalone paired carrier.",
+    "sources": ["s-wiki-lte", "s-wiki-nr"]
+  },
+  {
+    "id": "1800",
+    "band3gpp": "B3/n3",
+    "duplex": "FDD",
+    "ul": [1710, 1785],
+    "dl": [1805, 1880],
+    "tdd": null,
+    "role": "balanced",
+    "lteWidths": [1.4, 3, 5, 10, 15, 20],
+    "nrWidths": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50],
+    "sources": ["s-wiki-lte", "s-wiki-nr"]
+  },
+  {
+    "id": "2100",
+    "band3gpp": "B1/n1",
+    "duplex": "FDD",
+    "ul": [1920, 1980],
+    "dl": [2110, 2170],
+    "tdd": null,
+    "role": "balanced",
+    "lteWidths": [5, 10, 15, 20],
+    "nrWidths": [5, 10, 15, 20, 25, 30, 40, 45, 50],
+    "sources": ["s-wiki-lte", "s-wiki-nr"]
+  },
+  {
+    "id": "2300",
+    "band3gpp": "B40/n40",
+    "duplex": "TDD",
+    "ul": null,
+    "dl": null,
+    "tdd": [2300, 2400],
+    "role": "capacity",
+    "lteWidths": [5, 10, 15, 20],
+    "nrWidths": [5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100],
+    "nrWidthsRestricted": [5],
+    "nrWidthsRestrictedNote": "Per the 5G NR frequency bands table footnotes (3GPP TS 38.101-1), the 5 MHz channel bandwidth in n40 is for carrier aggregation or dual connectivity only; the planner does not use it for a standalone carrier.",
+    "sources": ["s-wiki-lte", "s-wiki-nr"]
+  },
+  {
+    "id": "2600",
+    "band3gpp": "B41/n41",
+    "duplex": "TDD",
+    "ul": null,
+    "dl": null,
+    "tdd": [2496, 2690],
+    "role": "capacity",
+    "lteWidths": [5, 10, 15, 20],
+    "nrWidths": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100],
+    "sources": ["s-wiki-lte", "s-wiki-nr"]
+  },
+  {
+    "id": "3500",
+    "band3gpp": "n78",
+    "duplex": "TDD",
+    "ul": null,
+    "dl": null,
+    "tdd": [3300, 3800],
+    "role": "5G",
+    "lteWidths": [],
+    "nrWidths": [10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100],
+    "sources": ["s-wiki-nr"]
+  }
+]

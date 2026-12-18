@@ -1,0 +1,384 @@
+[
+  {
+    "id": "gp-700",
+    "operator": "gp",
+    "band": "700",
+    "mhz": 10,
+    "event": "ev-2026-01-21-700",
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "A",
+    "derived": false,
+    "sources": [
+      "s-telenor-spectrum",
+      "s-dvt-2026-gp700"
+    ],
+    "note": "Exact position not published by BTRC or the operator"
+  },
+  {
+    "id": "tt-700",
+    "operator": "tt",
+    "band": "700",
+    "mhz": 10,
+    "event": "ev-2026-08-15-700",
+    "position": {
+      "ul": [
+        723,
+        733
+      ],
+      "dl": [
+        778,
+        788
+      ]
+    },
+    "positionStatus": "public",
+    "confidence": "B",
+    "derived": false,
+    "sources": [
+      "s-fe-2026-tt700",
+      "s-pa-2026-tt700"
+    ],
+    "note": "Blocks 3 and 4 (5 MHz each, 723-728 and 728-733 MHz uplink) of the five-block plan for the 700 MHz auction, combined into one contiguous 10 MHz block, as stated in The Financial Express report of the BTRC allocation decision; BTRC primary not reachable"
+  },
+  {
+    "id": "unassigned-700",
+    "operator": "unassigned",
+    "band": "700",
+    "mhz": 5,
+    "event": "ev-2026-01-21-700",
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "B",
+    "derived": false,
+    "sources": [
+      "s-fe-2026-tt700",
+      "s-pa-2026-tt700"
+    ],
+    "note": "Offered in January 2026, still unallocated. Exact position not published by BTRC or the operator"
+  },
+  {
+    "id": "disputed-700",
+    "operator": "disputed",
+    "band": "700",
+    "mhz": 20,
+    "event": null,
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "B",
+    "derived": false,
+    "sources": [
+      "s-pa-2026-tt700",
+      "s-fe-2026-tt700",
+      "s-ds-2026-robi700",
+      "s-tbs-2025-aonb"
+    ],
+    "note": "Tied up in the AONB legal dispute (12 MHz assigned to AONB in 2007 lies within it)"
+  },
+  {
+    "id": "gp-900",
+    "operator": "gp",
+    "band": "900",
+    "mhz": 7.4,
+    "event": "ev-2012-08-07-900",
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "A",
+    "derived": false,
+    "sources": [
+      "s-telenor-spectrum",
+      "s-tbs-2025-900",
+      "s-pa-2018-holdings"
+    ]
+  },
+  {
+    "id": "robi-900",
+    "operator": "robi",
+    "band": "900",
+    "mhz": 9,
+    "event": null,
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "B",
+    "derived": false,
+    "sources": [
+      "s-tbs-2025-900",
+      "s-pa-2018-holdings",
+      "s-wiki-robi"
+    ]
+  },
+  {
+    "id": "bl-900",
+    "operator": "bl",
+    "band": "900",
+    "mhz": 5,
+    "event": "ev-2012-08-07-900",
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "B",
+    "derived": false,
+    "sources": [
+      "s-tbs-2025-900",
+      "s-pa-2018-holdings"
+    ]
+  },
+  {
+    "id": "tt-900",
+    "operator": "tt",
+    "band": "900",
+    "mhz": 5.2,
+    "event": null,
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "B",
+    "derived": false,
+    "sources": [
+      "s-tbs-2025-900",
+      "s-pa-2018-holdings"
+    ],
+    "note": "Exact position not published by BTRC or the operator"
+  },
+  {
+    "id": "unassigned-900",
+    "operator": "unassigned",
+    "band": "900",
+    "mhz": 8.4,
+    "event": "ev-2026-12-21-900",
+    "position": {
+      "ul": [
+        880,
+        888.4
+      ],
+      "dl": [
+        925,
+        933.4
+      ]
+    },
+    "positionStatus": "public",
+    "confidence": "B",
+    "derived": false,
+    "sources": [
+      "s-fe-2026-900ext",
+      "s-dvt-2026-900prop"
+    ],
+    "note": "Extended 900 MHz, to be auctioned on 21 Dec 2026; frequencies as reported by The Financial Express from the BTRC auction instructions (published 3 Dec 2026); BTRC primary not reachable"
+  },
+  {
+    "id": "gp-1800",
+    "operator": "gp",
+    "band": "1800",
+    "mhz": 20,
+    "event": "ev-2021-03-08-1800",
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "A",
+    "derived": false,
+    "sources": [
+      "s-telenor-spectrum",
+      "s-ds-2021-auction"
+    ]
+  },
+  {
+    "id": "robi-1800",
+    "operator": "robi",
+    "band": "1800",
+    "mhz": 20,
+    "event": "ev-2021-03-08-1800",
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "B",
+    "derived": false,
+    "sources": [
+      "s-pa-2018-holdings",
+      "s-ds-2021-auction",
+      "s-wiki-robi"
+    ],
+    "note": "17.4 MHz in 2018 plus 2.6 MHz bought in 2021"
+  },
+  {
+    "id": "bl-1800",
+    "operator": "bl",
+    "band": "1800",
+    "mhz": 20,
+    "event": "ev-2021-03-08-1800",
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "B",
+    "derived": false,
+    "sources": [
+      "s-pa-2018-holdings",
+      "s-veon-2018-bl",
+      "s-ds-2021-auction"
+    ],
+    "note": "15.6 MHz after the 2018 auction plus 4.4 MHz bought in 2021"
+  },
+  {
+    "id": "tt-1800",
+    "operator": "tt",
+    "band": "1800",
+    "mhz": 10,
+    "event": null,
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "C",
+    "derived": false,
+    "sources": [
+      "s-pa-2018-holdings"
+    ]
+  },
+  {
+    "id": "gp-2100",
+    "operator": "gp",
+    "band": "2100",
+    "mhz": 20,
+    "event": "ev-2021-03-08-2100",
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "A",
+    "derived": false,
+    "sources": [
+      "s-telenor-spectrum",
+      "s-pa-2021-auction"
+    ]
+  },
+  {
+    "id": "robi-2100",
+    "operator": "robi",
+    "band": "2100",
+    "mhz": 15,
+    "event": "ev-2021-03-08-2100",
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "B",
+    "derived": false,
+    "sources": [
+      "s-pa-2021-auction",
+      "s-pa-2018-holdings"
+    ]
+  },
+  {
+    "id": "bl-2100",
+    "operator": "bl",
+    "band": "2100",
+    "mhz": 15,
+    "event": "ev-2021-03-08-2100",
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "B",
+    "derived": false,
+    "sources": [
+      "s-pa-2021-auction",
+      "s-pa-2018-holdings",
+      "s-ds-2021-auction"
+    ]
+  },
+  {
+    "id": "tt-2100",
+    "operator": "tt",
+    "band": "2100",
+    "mhz": 10,
+    "event": null,
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "B",
+    "derived": false,
+    "sources": [
+      "s-pa-2021-auction",
+      "s-pa-2018-holdings"
+    ]
+  },
+  {
+    "id": "bl-2300",
+    "operator": "bl",
+    "band": "2300",
+    "mhz": 40,
+    "event": "ev-2022-03-31-2300",
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "B",
+    "derived": false,
+    "sources": [
+      "s-bss-2022-auction",
+      "s-wiki-mno-bd"
+    ]
+  },
+  {
+    "id": "tt-2300",
+    "operator": "tt",
+    "band": "2300",
+    "mhz": 30,
+    "event": "ev-2022-03-31-2300",
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "C",
+    "derived": false,
+    "sources": [
+      "s-bss-2022-auction",
+      "s-wiki-mno-bd"
+    ],
+    "note": "The 2022 report gives 30 MHz without naming the band; 2300 MHz per the operator listing"
+  },
+  {
+    "id": "unassigned-2300",
+    "operator": "unassigned",
+    "band": "2300",
+    "mhz": 30,
+    "event": "ev-2022-03-31-2300",
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "D",
+    "derived": true,
+    "sources": [
+      "s-bss-2022-auction"
+    ],
+    "note": "The report says 30 MHz of the 220 MHz offered in the 2300 and 2600 MHz bands went unsold but does not name the band. Placed in 2300 MHz because that band is 100 MHz wide and Banglalink (40) and Teletalk (30) took 70 MHz of it; see d-2022-unsold-band"
+  },
+  {
+    "id": "gp-2600",
+    "operator": "gp",
+    "band": "2600",
+    "mhz": 80,
+    "event": "ev-2024-08-15-2600",
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "A",
+    "derived": false,
+    "sources": [
+      "s-telenor-spectrum",
+      "s-bss-2022-auction",
+      "s-ds-2024-2600"
+    ],
+    "note": "60 MHz from the 2022 auction plus 20 MHz allocated in 2024"
+  },
+  {
+    "id": "robi-2600",
+    "operator": "robi",
+    "band": "2600",
+    "mhz": 80,
+    "event": "ev-2024-08-15-2600",
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "B",
+    "derived": false,
+    "sources": [
+      "s-bss-2022-auction",
+      "s-ds-2024-2600"
+    ],
+    "note": "60 MHz from the 2022 auction plus 20 MHz allocated in 2024"
+  },
+  {
+    "id": "tt-3500",
+    "operator": "tt",
+    "band": "3500",
+    "mhz": 60,
+    "event": "ev-2021-09-14-3500",
+    "position": null,
+    "positionStatus": "not-public",
+    "confidence": "B",
+    "derived": false,
+    "sources": [
+      "s-tbs-2021-3500",
+      "s-dvt-2021-3500"
+    ],
+    "note": "pilot"
+  }
+]

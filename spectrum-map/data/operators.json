@@ -1,0 +1,142 @@
+[
+  {
+    "id": "gp",
+    "name": "Grameenphone",
+    "ownership": [
+      {
+        "holder": "Telenor",
+        "pct": 55.8,
+        "source": "s-xinhua-2018-auction"
+      },
+      {
+        "holder": "Grameen Telecom",
+        "pct": 34.2,
+        "source": "s-xinhua-2018-auction"
+      },
+      {
+        "holder": "General public and other institutions",
+        "pct": 10,
+        "source": "s-wiki-mno-bd"
+      }
+    ],
+    "subscribers": [
+      {
+        "month": "2026-06",
+        "millions": 86.59,
+        "source": "s-fe-2026-subs-jun"
+      },
+      {
+        "month": "2026-09",
+        "millions": 87.16,
+        "source": "s-bss-2026-subs-sep"
+      },
+      {
+        "month": "2026-10",
+        "millions": 87.22,
+        "source": "s-fe-2026-subs-oct"
+      }
+    ],
+    "reportedTotalMHz": 137.4,
+    "reportedTotalSource": "s-tbs-2026-spectrum"
+  },
+  {
+    "id": "robi",
+    "name": "Robi Axiata",
+    "ownership": [
+      {
+        "holder": "Axiata",
+        "pct": 61.82,
+        "source": "s-wiki-robi"
+      },
+      {
+        "holder": "Airtel group",
+        "pct": 28.18,
+        "source": "s-wiki-robi"
+      },
+      {
+        "holder": "General public",
+        "pct": 10,
+        "source": "s-wiki-robi"
+      }
+    ],
+    "subscribers": [
+      {
+        "month": "2026-06",
+        "millions": 58.57,
+        "source": "s-fe-2026-subs-jun"
+      },
+      {
+        "month": "2026-09",
+        "millions": 59.23,
+        "source": "s-bss-2026-subs-sep"
+      },
+      {
+        "month": "2026-10",
+        "millions": 59.43,
+        "source": "s-fe-2026-subs-oct"
+      }
+    ],
+    "reportedTotalMHz": 124,
+    "reportedTotalSource": "s-tbs-2026-spectrum"
+  },
+  {
+    "id": "bl",
+    "name": "Banglalink",
+    "ownership": [
+      {
+        "holder": "VEON",
+        "pct": 100,
+        "source": "s-wiki-bl"
+      }
+    ],
+    "subscribers": [
+      {
+        "month": "2026-06",
+        "millions": 37.86,
+        "source": "s-fe-2026-subs-jun"
+      },
+      {
+        "month": "2026-09",
+        "millions": 38.07,
+        "source": "s-bss-2026-subs-sep"
+      },
+      {
+        "month": "2026-10",
+        "millions": 38.34,
+        "source": "s-fe-2026-subs-oct"
+      }
+    ],
+    "reportedTotalMHz": 80,
+    "reportedTotalSource": "s-tbs-2026-spectrum"
+  },
+  {
+    "id": "tt",
+    "name": "Teletalk",
+    "ownership": [
+      {
+        "holder": "Government of Bangladesh (state-owned)",
+        "pct": 100,
+        "source": "s-wiki-mno-bd"
+      }
+    ],
+    "subscribers": [
+      {
+        "month": "2026-06",
+        "millions": 6.8,
+        "source": "s-fe-2026-subs-jun"
+      },
+      {
+        "month": "2026-09",
+        "millions": 6.93,
+        "source": "s-bss-2026-subs-sep"
+      },
+      {
+        "month": "2026-10",
+        "millions": 6.96,
+        "source": "s-fe-2026-subs-oct"
+      }
+    ],
+    "reportedTotalMHz": 65.2,
+    "reportedTotalSource": "s-tbs-2026-spectrum"
+  }
+]

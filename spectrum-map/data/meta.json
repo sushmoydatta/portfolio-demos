@@ -1,0 +1,15 @@
+{
+  "asOf": "2026-12-17",
+  "revision": 1,
+  "population": {
+    "value": 169828911,
+    "year": 2022,
+    "source": "s-pa-2023-census"
+  },
+  "changes": [
+    {
+      "date": "2026-12-17",
+      "text": "First release: holdings per operator and band, auctions and allocations 2012-2026, rules, and source conflicts, each figure with its public source."
+    }
+  ]
+}

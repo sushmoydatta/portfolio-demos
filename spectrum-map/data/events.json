@@ -1,0 +1,262 @@
+[
+  {
+    "id": "ev-2012-08-07-900",
+    "date": "2012-08-07",
+    "kind": "renewal",
+    "status": "done",
+    "band": "900",
+    "title": "2G licences (900/1800 MHz) of Grameenphone, Banglalink, Robi and one other operator renewed for 15 years; MHz per operator not given",
+    "mhzByOperator": {},
+    "sources": [
+      "s-bdn-2012-renewal"
+    ]
+  },
+  {
+    "id": "ev-2018-02-13-1800",
+    "date": "2018-02-13",
+    "kind": "auction",
+    "status": "done",
+    "band": "1800",
+    "title": "4G spectrum auction, 1800 MHz (floor USD 30m/MHz): Grameenphone paid USD 155m for 5 MHz; Robi and Teletalk did not take part",
+    "mhzByOperator": {
+      "gp": 5,
+      "bl": 5.6
+    },
+    "sources": [
+      "s-bdn-2018-auction",
+      "s-xinhua-2018-auction",
+      "s-veon-2018-bl"
+    ]
+  },
+  {
+    "id": "ev-2018-02-13-2100",
+    "date": "2018-02-13",
+    "kind": "auction",
+    "status": "done",
+    "band": "2100",
+    "title": "4G spectrum auction, 2100 MHz (floor USD 27m/MHz); Banglalink paid USD 308.6m for 10.6 MHz across 1800 and 2100",
+    "mhzByOperator": {
+      "bl": 5
+    },
+    "sources": [
+      "s-veon-2018-bl",
+      "s-xinhua-2018-auction"
+    ]
+  },
+  {
+    "id": "ev-2021-03-08-1800",
+    "date": "2021-03-08",
+    "kind": "auction",
+    "status": "done",
+    "band": "1800",
+    "title": "Spectrum auction, 1800 MHz (7.4 MHz offered); part of 27.4 MHz sold for USD 885.35m across 1800 and 2100",
+    "mhzByOperator": {
+      "gp": 0.4,
+      "robi": 2.6,
+      "bl": 4.4
+    },
+    "pricePerMHz": 31,
+    "priceUnit": "USD million per MHz (base price)",
+    "sources": [
+      "s-ds-2021-auction",
+      "s-tl-2021-auction"
+    ]
+  },
+  {
+    "id": "ev-2021-03-08-2100",
+    "date": "2021-03-08",
+    "kind": "auction",
+    "status": "done",
+    "band": "2100",
+    "title": "Spectrum auction, 2100 MHz (20 MHz offered); Teletalk bid and withdrew; usable from 9 Apr 2021",
+    "mhzByOperator": {
+      "gp": 10,
+      "robi": 5,
+      "bl": 5
+    },
+    "pricePerMHz": 27,
+    "priceUnit": "USD million per MHz (base price)",
+    "sources": [
+      "s-ds-2021-auction",
+      "s-pa-2021-auction"
+    ]
+  },
+  {
+    "id": "ev-2021-09-14-3500",
+    "date": "2021-09-14",
+    "kind": "allocation",
+    "status": "done",
+    "band": "3500",
+    "title": "Teletalk allotted 60 MHz in 3.5 GHz for 5G on an experimental, refundable basis (BTRC decision as reported)",
+    "mhzByOperator": {
+      "tt": 60
+    },
+    "sources": [
+      "s-tbs-2021-3500",
+      "s-dvt-2021-3500"
+    ]
+  },
+  {
+    "id": "ev-2022-03-31-2300",
+    "date": "2022-03-31",
+    "kind": "auction",
+    "status": "done",
+    "band": "2300",
+    "title": "2300/2600 MHz auction, 15-year licences: 220 MHz offered, 190 MHz sold, 30 MHz unsold, Tk 106.46bn in total",
+    "mhzByOperator": {
+      "bl": 40,
+      "tt": 30
+    },
+    "sources": [
+      "s-bss-2022-auction"
+    ]
+  },
+  {
+    "id": "ev-2022-03-31-2600",
+    "date": "2022-03-31",
+    "kind": "auction",
+    "status": "done",
+    "band": "2600",
+    "title": "2300/2600 MHz auction, 15-year licences: 2600 MHz share",
+    "mhzByOperator": {
+      "gp": 60,
+      "robi": 60
+    },
+    "sources": [
+      "s-bss-2022-auction"
+    ]
+  },
+  {
+    "id": "ev-2024-08-15-2600",
+    "date": "2024-08-15",
+    "kind": "allocation",
+    "status": "done",
+    "band": "2600",
+    "title": "BTRC approves 20 MHz more 2.6 GHz each for Grameenphone and Robi, 15 years, 10 annual instalments (date reported)",
+    "mhzByOperator": {
+      "gp": 20,
+      "robi": 20
+    },
+    "pricePerMHz": 58,
+    "priceUnit": "BDT crore per MHz",
+    "totalPrice": 1160,
+    "sources": [
+      "s-ds-2024-2600"
+    ]
+  },
+  {
+    "id": "ev-2026-01-21-700",
+    "date": "2026-01-21",
+    "kind": "auction",
+    "status": "done",
+    "band": "700",
+    "title": "700 MHz auction: 25 MHz offered in five blocks, cap 10 MHz per operator; Grameenphone sole bidder (result reported 23 Jan 2026)",
+    "mhzByOperator": {
+      "gp": 10
+    },
+    "pricePerMHz": 237,
+    "priceUnit": "BDT crore per MHz",
+    "totalPrice": 2370,
+    "unsoldMHz": 15,
+    "sources": [
+      "s-ds-2026-robi700",
+      "s-ds-2026-cap",
+      "s-dvt-2026-gp700",
+      "s-fe-2026-gp700"
+    ]
+  },
+  {
+    "id": "ev-2026-08-15-700",
+    "date": "2026-08-15",
+    "kind": "allocation",
+    "status": "done",
+    "band": "700",
+    "title": "Teletalk allocated 10 MHz of 700 MHz (723-733 paired with 778-788 MHz) at the auction base price (approval as reported)",
+    "mhzByOperator": {
+      "tt": 10
+    },
+    "pricePerMHz": 237,
+    "priceUnit": "BDT crore per MHz",
+    "totalPrice": 2370,
+    "sources": [
+      "s-fe-2026-tt700",
+      "s-pa-2026-tt700"
+    ]
+  },
+  {
+    "id": "ev-2026-11-10-900",
+    "date": "2026-11-10",
+    "kind": "renewal",
+    "status": "pending",
+    "band": "900",
+    "title": "Licence expiry and renewal of 900 MHz spectrum (79.2 MHz across 900/1800/2100 in all); outcome not yet public",
+    "mhzByOperator": {},
+    "sources": [
+      "s-ds-2026-renewal",
+      "s-tbs-2026-spectrum",
+      "s-bdn-2026-renewal"
+    ]
+  },
+  {
+    "id": "ev-2026-11-10-1800",
+    "date": "2026-11-10",
+    "kind": "renewal",
+    "status": "pending",
+    "band": "1800",
+    "title": "Licence expiry and renewal of 1800 MHz spectrum; outcome not yet public",
+    "mhzByOperator": {},
+    "sources": [
+      "s-ds-2026-renewal"
+    ]
+  },
+  {
+    "id": "ev-2026-11-10-2100",
+    "date": "2026-11-10",
+    "kind": "renewal",
+    "status": "pending",
+    "band": "2100",
+    "title": "Licence expiry and renewal of 2100 MHz spectrum; outcome not yet public",
+    "mhzByOperator": {},
+    "sources": [
+      "s-ds-2026-renewal"
+    ]
+  },
+  {
+    "id": "ev-2026-12-21-900",
+    "date": "2026-12-21",
+    "kind": "auction",
+    "status": "pending",
+    "band": "900",
+    "title": "Extended 900 MHz auction: 8.4 MHz (880-888.4 / 925-933.4 MHz) in seven blocks, assignments valid to 19 Dec 2030",
+    "mhzByOperator": {},
+    "pricePerMHz": 214,
+    "priceUnit": "BDT crore per MHz (base, first two blocks; 178 for the other five)",
+    "sources": [
+      "s-fe-2026-900ext"
+    ]
+  },
+  {
+    "id": "hz-3500-open-2027",
+    "expected": "2027",
+    "kind": "auction",
+    "status": "horizon",
+    "band": "3500",
+    "title": "Anticipated: a regulator roadmap expects about 460 MHz of the 3.5 GHz band to open for mobile services in 2027; no auction date or price is set",
+    "mhzByOperator": {},
+    "sources": [
+      "s-ds-2026-ctg-port-3500"
+    ]
+  },
+  {
+    "id": "hz-3500-private-5g",
+    "expected": "no date given",
+    "kind": "allocation",
+    "status": "horizon",
+    "band": "3500",
+    "title": "Anticipated: BTRC is considering 40 MHz (3760-3800 MHz) for private 5G and 50 MHz (3310-3360 MHz) for security agencies within the 3.5 GHz band; not decided",
+    "mhzByOperator": {},
+    "sources": [
+      "s-ds-2026-ctg-port-3500"
+    ]
+  }
+]

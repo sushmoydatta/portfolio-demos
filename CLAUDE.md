@@ -39,6 +39,15 @@ data analysis** roles. Data analysis and dashboard building are the added advant
    hooks (`.githooks/`) run it too. **Never** use `--no-verify`. If it fails, fix the content — do not
    edit the term list or the scanner to make it pass.
 10. **Never push** without the owner's explicit go-ahead for that push.
+11. **One exception, `spectrum-map` only (owner decision 2026-12-17).** That demo shows real, *public*
+    spectrum data (regulator notices, operator investor-relations filings, financial press), every figure with
+    its public source link and an "as of" date. Rules 2-4 are relaxed for it only as follows: the public names in
+    `spectrum-map/PUBLIC_NAMES.txt` may appear in `spectrum-map/`, `tests/spectrum-map/` and the spectrum-map
+    design docs, and nowhere else. Every figure is re-gathered from the public source, never copied from
+    `notes/`; nothing internal to the employer (plans, costs, network data) is used. Modelled scenarios are
+    labelled as modelled. Rule 1 and rules 5-10 still apply in full. It is also the one demo that may go beyond
+    the original tool (owner decision 2026-12-17): it is a new, real planning tool, described on the page and in
+    its README as "rebuilt and extended" from the original, saying which parts are new; never as a replica.
 
 ## 2. The invented world (shared by the telecom demos)
 
@@ -113,7 +122,7 @@ The main portfolio is a separate repo (React + TypeScript + Tailwind + Framer Mo
 |---|---|---|
 | `alarm-rca` | multi-domain alarm correlation / root-cause engine with human validation and anomaly radar | Northwind Mobile alarms |
 | `ops-activity` | network-element operation and security log pipeline with config-driven extraction and activity dashboard | Northwind Mobile element logs |
-| `spectrum-map` | spectrum holdings dashboard with editable band plan and scenarios | Valdoria spectrum market |
+| `spectrum-map` | spectrum holdings dashboard with editable band plan and scenarios | real public spectrum data, cited (rule 11) |
 | `safety-actions` | safety-action follow-up tracker (owners, overdue, chase emails) | non-telecom |
 | `cost-lens` | procurement commitments vs evidence matching and price intelligence | non-telecom |
 

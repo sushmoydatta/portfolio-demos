@@ -7,6 +7,7 @@
 // fallbacks: one with the CDN blocked (must show the flat tree, with no errors beyond the blocked
 // request itself) and one with reduced motion.
 //   node scripts/screenshots.mjs alarm-rca
+//   node scripts/screenshots.mjs spectrum-map   (all 9 views; the 3D and CDN passes are alarm-rca only)
 import { mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -26,6 +27,26 @@ const ROUTES = {
     ['backend', '#/backend?stage=incidents'],
   ],
 };
+const ALL_VIEWS = ['overview', 'bandplan', 'compare', 'timeline', 'register', 'reference', 'carriers', 'scenarios', 'sources'];
+ROUTES['spectrum-map'] = ALL_VIEWS.map((v) => [v, `#/${v}`]);
+// Scenario studio: one shot with the extended-900 two-block preset active, one with a failing rule (700 cap, operator already at 10 MHz).
+ROUTES['spectrum-map'] = ROUTES['spectrum-map'].flatMap(([n, h, a]) => (n === 'scenarios' ? [
+  [n, h, async (p) => { await p.click('[data-preset="ext900-2"]'); await p.waitForSelector('.scenario-banner'); }],
+  ['scenarios-fail', h, async (p) => { await p.click('[data-preset="b700-remaining"]'); await p.waitForTimeout(200); if (await p.$('#pend-replace')) await p.click('#pend-replace'); await p.waitForSelector('.checks .is-fail'); }],
+] : [[n, h, a]]));
+// Presentation mode (first step, and the modelled-scenario step) and the import dialog showing a validation report for a bad file.
+const BAD_IMPORT = '{"bands":[],"operators":[],"holdings":[{"id":"h1","band":"zz","operator":"","mhz":-1,"sources":[]}],"rules":[],"events":[],"sources":[]}';
+ROUTES['spectrum-map'].push(
+  ['present', '#/present?step=1'],
+  ['present-scenario', '#/present?step=6'],
+  ['menus', '#/timeline', async (p) => { await p.click('#menu-print-btn'); }],
+  ['import', '#/overview', async (p) => {
+    await p.click('#menu-data-btn');
+    await p.click('#import-btn');
+    await p.setInputFiles('#imp-file', { name: 'bad.json', mimeType: 'application/json', buffer: Buffer.from(BAD_IMPORT) });
+    await p.waitForSelector('.imp-report');
+  }],
+);
 const SIZES = [[1440, 900], [390, 844]];
 const CHROME = ['C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',
   '/usr/bin/google-chrome', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'].find((p) => existsSync(p));
@@ -77,7 +98,7 @@ try {
   for (const [w, h] of SIZES) {
     const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 1 });
     for (const [name, hash, act] of ROUTES[demo]) {
-      await shoot(ctx, w, name, hash, act, { expectMode: name === 'overview' && w === 1440 ? '3d' : null });
+      await shoot(ctx, w, name, hash, act, { expectMode: demo === 'alarm-rca' && name === 'overview' && w === 1440 ? '3d' : null });
     }
     await ctx.close();
   }

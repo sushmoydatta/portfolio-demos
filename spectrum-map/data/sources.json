@@ -1,0 +1,417 @@
+[
+  {
+    "id": "s-telenor-spectrum",
+    "title": "Spectrum resources (Grameenphone, Bangladesh rows)",
+    "publisher": "Telenor Group, investor relations",
+    "url": "https://www.telenor.com/investors/reports-and-information/spectrum",
+    "published": "2026-02-05",
+    "accessed": "2026-12-17",
+    "primaryDocument": true
+  },
+  {
+    "id": "s-tbs-2026-spectrum",
+    "title": "What is mobile spectrum, and which frequency bands are most important?",
+    "publisher": "The Business Standard",
+    "url": "https://www.tbsnews.net/bangladesh/what-mobile-spectrum-and-which-frequency-bands-are-most-important-1547051",
+    "published": "2026-09-19",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-bdn-2026-renewal",
+    "title": "Will Bangladesh's spectrum renewal finally strike the right balance?",
+    "publisher": "bdnews24.com",
+    "url": "https://bdnews24.com/business/8c905b19616e",
+    "published": "2026-08-04",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-ds-2026-renewal",
+    "title": "BTRC seeks Tk 21,250cr for spectrum renewal",
+    "publisher": "The Daily Star",
+    "url": "https://www.thedailystar.net/business/economy/news/btrc-seeks-tk-21250cr-spectrum-renewal-4313996",
+    "published": "2026-11-03",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-tbs-2025-900",
+    "title": "GP denied spectrum in 850 MHz band amid competitors' opposition",
+    "publisher": "The Business Standard",
+    "url": "https://www.tbsnews.net/bangladesh/telecom/gp-denied-spectrum-850-mhz-band-amid-competitors-opposition-1049211",
+    "published": "2025-01-22",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-bdn-2012-renewal",
+    "title": "2G licence of 4 operators renewed",
+    "publisher": "bdnews24.com",
+    "url": "https://bdnews24.com/business/2g-licence-of-4-operators-renewed",
+    "published": "2012-08-08",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-bdn-2018-auction",
+    "title": "Bangladesh earns almost Tk 53bn in revenue from 4G spectrum auction",
+    "publisher": "bdnews24.com",
+    "url": "https://bdnews24.com/business/bangladesh-earns-almost-tk-53bn-in-revenue-from-4g-spectrum-auction",
+    "published": "2018-02-13",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-xinhua-2018-auction",
+    "title": "Bangladesh 4G spectrum auction attracts nearly 500 mln USD in bids",
+    "publisher": "Xinhua",
+    "url": "https://www.xinhuanet.com/english/2018-02/13/c_136973314.htm",
+    "published": "2018-02-13",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-veon-2018-bl",
+    "title": "Banglalink Acquires Additional Spectrum And 4G/LTE License",
+    "publisher": "VEON Ltd. (via PR Newswire)",
+    "url": "https://www.prnewswire.com/news-releases/banglalink-acquires-additional-spectrum-and-4glte-license-300598034.html",
+    "published": "2018-02-13",
+    "accessed": "2026-12-17",
+    "primaryDocument": true
+  },
+  {
+    "id": "s-pa-2018-holdings",
+    "title": "Mobile operators to get 4G licenses Monday",
+    "publisher": "Prothom Alo English",
+    "url": "https://en.prothomalo.com/science-technology/news/171297/Mobile-operators-to-get-4G-licenses-Monday",
+    "published": "2018-02-18",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-ds-2021-auction",
+    "title": "Spectrum auction fetches $885m for govt",
+    "publisher": "The Daily Star",
+    "url": "https://www.thedailystar.net/business/news/spectrum-auction-fetches-885m-govt-2057409",
+    "published": "2021-03-08",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-tl-2021-auction",
+    "title": "Bangladesh fetches $885 mn during spectrum auction in March 2021",
+    "publisher": "TelecomLead",
+    "url": "https://telecomlead.com/4g-lte/bangladesh-fetches-885-mn-during-spectrum-auction-in-march-2021-99144",
+    "published": "2021-03-10",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-pa-2021-auction",
+    "title": "BTRC's spectrum auction: govt earns around Tk 30b",
+    "publisher": "Prothom Alo English",
+    "url": "https://en.prothomalo.com/business/btrcs-spectrum-auction-govt-earns-around-tk-30b",
+    "published": "2021-03-09",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-tbs-2021-3500",
+    "title": "Teletalk gets 60MHz frequency of 5G; spectrum auction in December",
+    "publisher": "The Business Standard",
+    "url": "https://www.tbsnews.net/node/302377",
+    "published": "2021-09-14",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-dvt-2021-3500",
+    "title": "Bangladesh awards 60MHz of airwaves in 3.5GHz band to Teletalk",
+    "publisher": "Developing Telecoms",
+    "url": "https://developingtelecoms.com/telecom-business/telecom-regulation/11915-bangladesh-awards-60mhz-of-airwaves-in-3-5ghz-band-to-teletalk.html",
+    "published": "2021-09-17",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-bss-2022-auction",
+    "title": "BTRC sells 190Mhz spectrum at Tk 106.46bn",
+    "publisher": "BSS (Bangladesh Sangbad Sangstha)",
+    "url": "https://www.bssnews.net/news/53578",
+    "published": "2022-03-31",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-ds-2024-2600",
+    "title": "GP, Robi get 20MHz of spectrum each to improve service",
+    "publisher": "The Daily Star",
+    "url": "https://www.thedailystar.net/business/news/gp-robi-get-20mhz-spectrum-each-improve-service-3678626",
+    "published": "2024-08-15",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-tbs-2025-aonb",
+    "title": "BTRC 'oversight' locks up golden spectrum for 17 years",
+    "publisher": "The Business Standard",
+    "url": "https://www.tbsnews.net/node/1289306",
+    "published": "2025-11-19",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-ds-2026-cap",
+    "title": "BTRC lowers cap for spectrum acquisition",
+    "publisher": "The Daily Star",
+    "url": "https://www.thedailystar.net/business/news/btrc-lowers-cap-spectrum-acquisition-4074916",
+    "published": "2026-01-06",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-ds-2026-robi700",
+    "title": "Robi withdraws from 700 MHz spectrum auction",
+    "publisher": "The Daily Star",
+    "url": "https://www.thedailystar.net/business/news/robi-withdraws-700-mhz-spectrum-auction-4075491",
+    "published": "2026-01-07",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-dvt-2026-gp700",
+    "title": "Grameenphone is lone buyer in Bangladesh's 700MHz auction",
+    "publisher": "Developing Telecoms",
+    "url": "https://developingtelecoms.com/telecom-business/telecom-regulation/19656-grameenphone-is-lone-buyer-in-bangladeshs-700mhz-auction.html",
+    "published": "2026-01-23",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-fe-2026-gp700",
+    "title": "BTRC seeks to ease spectrum concerns as GP secures 700 MHz allocation",
+    "publisher": "The Financial Express",
+    "url": "https://thefinancialexpress.com.bd/trade/btrc-seeks-to-ease-spectrum-concerns-as-gp-secures-700-mhz-allocation",
+    "published": "2026-02-03",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-pa-2026-tt700",
+    "title": "Teletalk receives new spectrum despite Tk 55b in outstanding dues",
+    "publisher": "Prothom Alo English",
+    "url": "https://en.prothomalo.com/bangladesh/i68hj85847",
+    "published": "2026-05-18",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-fe-2026-tt700",
+    "title": "BTRC allocates 10 MHz spectrum to Teletalk",
+    "publisher": "The Financial Express",
+    "url": "https://thefinancialexpress.com.bd/trade/btrc-allocates-10-mhz-spectrum-to-teletalk",
+    "published": "2026-08-15",
+    "accessed": "2026-12-17",
+    "reportsBtrcDocument": true
+  },
+  {
+    "id": "s-dvt-2026-900prop",
+    "title": "BTRC proposes base prices for upcoming lower band spectrum auction",
+    "publisher": "Developing Telecoms",
+    "url": "https://developingtelecoms.com/telecom-business/telecom-regulation/20949-btrc-proposes-base-prices-for-upcoming-lower-band-spectrum-auction.html",
+    "published": "2026-10-12",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-fe-2026-900ext",
+    "title": "BTRC to auction 8.4MHz of 900MHz spectrum on Dec 21",
+    "publisher": "The Financial Express",
+    "url": "https://thefinancialexpress.com.bd/trade/btrc-to-auction-84mhz-of-900mhz-spectrum-on-dec-21",
+    "published": "2026-12-05",
+    "accessed": "2026-12-17",
+    "reportsBtrcDocument": true
+  },
+  {
+    "id": "s-fe-2026-subs-jun",
+    "title": "Internet subscriber growth outpaces mobile connections in H1",
+    "publisher": "The Financial Express",
+    "url": "https://thefinancialexpress.com.bd/trade/internet-subscriber-growth-outpaces-mobile-connections-in-h1",
+    "published": "2026-08-03",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-bss-2026-subs-sep",
+    "title": "Mobile market expands as major operators strengthen subscriber bases",
+    "publisher": "BSS (Bangladesh Sangbad Sangstha)",
+    "url": "https://www.bssnews.net/special-stories/445124",
+    "published": "2026-11-12",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-fe-2026-subs-oct",
+    "title": "Internet subscribers surge by 2.14 million in October",
+    "publisher": "The Financial Express",
+    "url": "https://thefinancialexpress.com.bd/trade/internet-subscribers-surge-by-214-million-in-october",
+    "published": "2026-12-04",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-pa-2023-census",
+    "title": "Country's population reaches nearly 170 million",
+    "publisher": "Prothom Alo English (BSS report)",
+    "url": "https://en.prothomalo.com/bangladesh/mig96kpwi5",
+    "published": "2023-04-09",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-wiki-lte",
+    "title": "LTE frequency bands (summary of 3GPP TS 36.101)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/LTE_frequency_bands",
+    "published": "2026-12-17",
+    "accessed": "2026-12-17",
+    "publishedKnown": false
+  },
+  {
+    "id": "s-wiki-nr",
+    "title": "5G NR frequency bands (summary of 3GPP TS 38.101-1)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/5G_NR_frequency_bands",
+    "published": "2026-12-17",
+    "accessed": "2026-12-17",
+    "publishedKnown": false
+  },
+  {
+    "id": "s-wiki-mno-bd",
+    "title": "List of mobile network operators of Bangladesh (section in the Asia-Pacific list)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_mobile_network_operators_of_Bangladesh",
+    "published": "2026-12-17",
+    "accessed": "2026-12-17",
+    "publishedKnown": false
+  },
+  {
+    "id": "s-wiki-robi",
+    "title": "Robi (company)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Robi_(company)",
+    "published": "2026-12-17",
+    "accessed": "2026-12-17",
+    "publishedKnown": false
+  },
+  {
+    "id": "s-wiki-bl",
+    "title": "Banglalink",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Banglalink",
+    "published": "2026-12-17",
+    "accessed": "2026-12-17",
+    "publishedKnown": false
+  },
+  {
+    "id": "s-sm-bgd",
+    "title": "Global 4G / 5G Frequencies Database: Bangladesh",
+    "publisher": "Spectrum Monitoring",
+    "url": "https://www.spectrummonitoring.com/frequencies.php?market=BGD",
+    "published": "2026-06-04",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-st-bgd",
+    "title": "Bangladesh mobile frequency spectrum bands (licence rows citing BTRC)",
+    "publisher": "Spectrum Tracker",
+    "url": "https://www.spectrum-tracker.com/bangladesh",
+    "published": "2026-08-19",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-fe-btrc-qos-2026-07",
+    "title": "BTRC finds Robi weakest among pvt MNOs on several key indicators",
+    "publisher": "The Financial Express",
+    "url": "https://thefinancialexpress.com.bd/trade/btrc-finds-robi-weakest-among-pvt-mnos-on-several-key-indicators",
+    "published": "2026-09-05",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-bss-ookla-h1-2026",
+    "title": "Mobile operators lead across speed, gaming, video categories: Ookla",
+    "publisher": "BSS",
+    "url": "https://www.bssnews.net/news/452981",
+    "published": "2026-12-03",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-opensignal-2026-01",
+    "title": "Bangladesh, January 2026, Mobile Network Experience",
+    "publisher": "Opensignal",
+    "url": "https://insights.opensignal.com/reports/2026/01/bangladesh/mobile-network-experience",
+    "published": "2026-01-01",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-ds-2026-ctg-port-3500",
+    "title": "Ctg port gets 5G spectrum for smart port trial",
+    "publisher": "The Daily Star",
+    "url": "https://www.thedailystar.net/business/economy/news/ctg-port-gets-5g-spectrum-smart-port-trial-4190046",
+    "published": "2026-06-04",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-itu-v431",
+    "title": "Recommendation ITU-R V.431-9: Nomenclature of the frequency and wavelength bands used in telecommunications (10/2025 edition)",
+    "publisher": "ITU-R",
+    "url": "https://www.itu.int/rec/R-REC-V.431/en",
+    "published": "2025-10-01",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-wiki-radio-spectrum",
+    "title": "Radio spectrum (ITU band designations table, secondary reading)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Radio_spectrum",
+    "published": "2026-12-17",
+    "accessed": "2026-12-17",
+    "publishedKnown": false
+  },
+  {
+    "id": "s-3gpp-36101",
+    "title": "TS 36.101: E-UTRA; User Equipment (UE) radio transmission and reception",
+    "publisher": "3GPP",
+    "url": "https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=2411",
+    "published": "2026-12-17",
+    "accessed": "2026-12-17",
+    "publishedKnown": false
+  },
+  {
+    "id": "s-3gpp-38101-1",
+    "title": "TS 38.101-1: NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone",
+    "publisher": "3GPP",
+    "url": "https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=3283",
+    "published": "2026-12-17",
+    "accessed": "2026-12-17",
+    "publishedKnown": false
+  },
+  {
+    "id": "s-3gpp-rel20-6g",
+    "title": "Rel-20 Planning and Progress in TSG SA (6G studies in Release 20, normative 6G work in Release 21)",
+    "publisher": "3GPP",
+    "url": "https://www.3gpp.org/news-events/3gpp-news/sa-rel20",
+    "published": "2025-02-03",
+    "accessed": "2026-12-17"
+  },
+  {
+    "id": "s-itu-imt2030",
+    "title": "IMT-2030 (6G) timeline and milestones",
+    "publisher": "ITU-R",
+    "url": "https://www.itu.int/en/ITU-R/study-groups/rsg5/rwp5d/imt-2030/Pages/default.aspx",
+    "published": "2026-12-17",
+    "accessed": "2026-12-17",
+    "publishedKnown": false
+  },
+  {
+    "id": "s-wiki-gsm",
+    "title": "GSM frequency bands",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/GSM_frequency_bands",
+    "published": "2026-12-17",
+    "accessed": "2026-12-17",
+    "publishedKnown": false
+  },
+  {
+    "id": "s-wiki-umts",
+    "title": "UMTS frequency bands",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/UMTS_frequency_bands",
+    "published": "2026-12-17",
+    "accessed": "2026-12-17",
+    "publishedKnown": false
+  },
+  {
+    "id": "s-itu-m2160",
+    "title": "Recommendation ITU-R M.2160: Framework and overall objectives of the future development of IMT for 2030 and beyond",
+    "publisher": "ITU-R",
+    "url": "https://www.itu.int/rec/R-REC-M.2160/en",
+    "published": "2023-11-01",
+    "accessed": "2026-12-17"
+  }
+]

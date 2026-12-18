@@ -1,0 +1,305 @@
+[
+  {
+    "id": "d-2018-vs-2021-auction",
+    "topic": "Which auction sold 27.4 MHz (2018 or 2021)",
+    "sideA": {
+      "claim": "The 27.4 MHz sale (USD 885.35m) was the March 2021 auction of 1800 and 2100 MHz.",
+      "sources": [
+        "s-ds-2021-auction",
+        "s-tl-2021-auction"
+      ]
+    },
+    "sideB": {
+      "claim": "The February 2018 auction sold 15.6 MHz: Grameenphone 5 MHz (1800), Banglalink 10.6 MHz (1800 and 2100).",
+      "sources": [
+        "s-bdn-2018-auction",
+        "s-veon-2018-bl",
+        "s-xinhua-2018-auction"
+      ]
+    },
+    "treatment": "Two separate auctions that are easily conflated; both are kept as their own events with their own figures."
+  },
+  {
+    "id": "d-3500-pilot-year",
+    "topic": "Teletalk 3.5 GHz: year and pilot status",
+    "sideA": {
+      "claim": "BTRC allotted Teletalk 60 MHz in September 2021, experimental and on a refundable condition.",
+      "sources": [
+        "s-tbs-2021-3500"
+      ]
+    },
+    "sideB": {
+      "claim": "The same 60 MHz is described as an award for a commercial 5G launch, subject to BTRC conditions.",
+      "sources": [
+        "s-dvt-2021-3500"
+      ]
+    },
+    "treatment": "Dated 2021-09-14 and held as a pilot (note \"pilot\"); kept out of the 406.6 MHz core totals."
+  },
+  {
+    "id": "d-aonb-12-vs-20",
+    "topic": "700 MHz spectrum tied up in the AONB dispute: 12 or 20 MHz",
+    "sideA": {
+      "claim": "BTRC assigned AONB 12 MHz in the 700 MHz band in 2007.",
+      "sources": [
+        "s-tbs-2025-aonb",
+        "s-ds-2026-robi700"
+      ]
+    },
+    "sideB": {
+      "claim": "20 MHz of the 45 MHz band is tied up in legal complications.",
+      "sources": [
+        "s-pa-2026-tt700",
+        "s-fe-2026-tt700",
+        "s-dvt-2026-gp700"
+      ]
+    },
+    "treatment": "Both hold: the 12 MHz AONB assignment lies within 20 MHz withheld from auction. The dataset holds 20 MHz as \"disputed\" (45 = 25 offered + 20)."
+  },
+  {
+    "id": "d-renewal-split",
+    "topic": "Spectrum due for renewal in November 2026, per operator",
+    "sideA": {
+      "claim": "Grameenphone 32.4, Robi 22.4, Banglalink 24.4 MHz (79.2 MHz in all).",
+      "sources": [
+        "s-tbs-2026-spectrum"
+      ]
+    },
+    "sideB": {
+      "claim": "Grameenphone 32.4, Robi 29.4, Banglalink 21 MHz.",
+      "sources": [
+        "s-bdn-2026-renewal"
+      ]
+    },
+    "treatment": "Side A sums to 79.2 MHz, the total in the renewal proposal; side B sums to 82.8 MHz. Only Grameenphone's 32.4 MHz is confirmed (it matches the Telenor rows expiring 2026). Renewal events carry no per-operator MHz until BTRC publishes the outcome."
+  },
+  {
+    "id": "d-463-vs-406",
+    "topic": "National total: 463 MHz vs 406.6 MHz core plus the 60 MHz 3.5 GHz pilot",
+    "sideA": {
+      "claim": "Operators use 463 MHz nationwide: 406.6 MHz in core bands and 57 MHz in specialised extensions (BTRC data).",
+      "sources": [
+        "s-tbs-2026-spectrum"
+      ]
+    },
+    "sideB": {
+      "claim": "The only non-core holding found is Teletalk's 60 MHz at 3.5 GHz, which would give 466.6 MHz.",
+      "sources": [
+        "s-tbs-2021-3500"
+      ]
+    },
+    "treatment": "Totals use the 406.6 MHz core figure, which the per-band holdings match exactly. The 3 MHz gap between 57 and 60 is left unexplained; the pilot is shown separately."
+  },
+  {
+    "id": "d-subscriber-recency",
+    "topic": "Which subscriber figures are current",
+    "sideA": {
+      "claim": "Grameenphone 85.90m, Robi 58.18m, Banglalink 37.71m, Teletalk 6.81m (undated; total matches end-May 2026).",
+      "sources": [
+        "s-wiki-mno-bd"
+      ]
+    },
+    "sideB": {
+      "claim": "BTRC October 2026: Grameenphone 87.22m, Robi 59.43m, Banglalink 38.34m, Teletalk 6.96m (191.95m).",
+      "sources": [
+        "s-fe-2026-subs-oct"
+      ]
+    },
+    "treatment": "Subscribers are a dated monthly series (June, September, October 2026) from BTRC figures reported in the press; the latest month, October 2026, is used for all four operators."
+  },
+  {
+    "id": "d-700-offered",
+    "topic": "700 MHz offered in January 2026: 20 or 25 MHz",
+    "sideA": {
+      "claim": "20 MHz was auctioned in January 2026: Grameenphone took 10 MHz, the other 10 MHz went to Teletalk.",
+      "sources": [
+        "s-tbs-2026-spectrum",
+        "s-bdn-2026-renewal"
+      ]
+    },
+    "sideB": {
+      "claim": "25 MHz was offered in five blocks; Grameenphone bought 10 MHz; Teletalk later got 10 MHz by allocation; 5 MHz remains.",
+      "sources": [
+        "s-fe-2026-tt700",
+        "s-pa-2026-tt700",
+        "s-dvt-2026-gp700"
+      ]
+    },
+    "treatment": "Follows side B (three sources, consistent with the 45 MHz band): auction of 25 MHz, Teletalk as a separate allocation, 5 MHz unassigned."
+  },
+  {
+    "id": "d-900-remainders",
+    "topic": "Banglalink and Teletalk 900 MHz: derived remainders or published figures",
+    "sideA": {
+      "claim": "With no per-band source, Banglalink 5 MHz and Teletalk 5.2 MHz at 900 MHz could only be worked out as remainders of the reported totals.",
+      "sources": [
+        "s-tbs-2026-spectrum"
+      ]
+    },
+    "sideB": {
+      "claim": "BTRC data gives 900 MHz holdings directly: Robi 9, Grameenphone 7.4, Banglalink 5, Teletalk 5.2 MHz; a 2018 holdings table gives the same four values.",
+      "sources": [
+        "s-tbs-2025-900",
+        "s-pa-2018-holdings"
+      ]
+    },
+    "treatment": "Both values are now sourced (confidence B, not derived); the remainder arithmetic agrees with them. The only derived holding is the unassigned 2300 MHz block (d-2022-unsold-band)."
+  },
+  {
+    "id": "d-900-licence-summary",
+    "topic": "Who holds 900 MHz",
+    "sideA": {
+      "claim": "A frequency database's licence summary lists 900 MHz only for Robi and Teletalk.",
+      "sources": [
+        "s-sm-bgd"
+      ]
+    },
+    "sideB": {
+      "claim": "Grameenphone holds 2x7.4 MHz at 900 MHz (operator filing) and Banglalink 5 MHz (BTRC data).",
+      "sources": [
+        "s-telenor-spectrum",
+        "s-tbs-2025-900"
+      ]
+    },
+    "treatment": "Follows side B: an operator filing and BTRC data outrank a third-party summary. The four 900 MHz holdings (26.6 MHz) fill 888.4-915 MHz exactly, matching the database's 888.4 MHz edge."
+  },
+  {
+    "id": "d-2018-gp-1800",
+    "topic": "Grameenphone 1800 MHz after the 2018 auction: 15.6 or 19.6 MHz",
+    "sideA": {
+      "claim": "A 2018 holdings table gives Grameenphone 7.4 (900) + 15.6 (1800) + 10 (2100) with a total of 37 MHz.",
+      "sources": [
+        "s-pa-2018-holdings"
+      ]
+    },
+    "sideB": {
+      "claim": "Operator rows give 7.4 + 7.2 + 5 = 19.6 MHz at 1800 before the 0.4 MHz bought in 2021.",
+      "sources": [
+        "s-telenor-spectrum"
+      ]
+    },
+    "treatment": "15.6 does not add up to the article's own 37 MHz total; 19.6 does. Grameenphone 1800 MHz is held at 20 MHz per the operator filing."
+  },
+  {
+    "id": "d-2600-term",
+    "topic": "2.6 GHz licence term",
+    "sideA": {
+      "claim": "The 2022 auction sold spectrum for 15 years.",
+      "sources": [
+        "s-bss-2022-auction"
+      ]
+    },
+    "sideB": {
+      "claim": "Grameenphone's 2022 and 2025 2.6 GHz rows both expire in 2033.",
+      "sources": [
+        "s-telenor-spectrum"
+      ]
+    },
+    "treatment": "The expiry rule uses the operator filing (2033) for Grameenphone only; the gap to a 15-year term is not explained by the sources."
+  },
+  {
+    "id": "d-700-term",
+    "topic": "Grameenphone 700 MHz licence term",
+    "sideA": {
+      "claim": "Base price set for a 15-year licence.",
+      "sources": [
+        "s-ds-2026-cap"
+      ]
+    },
+    "sideB": {
+      "claim": "The allocation is valid for 13 years; operator rows show 2026 to 2039.",
+      "sources": [
+        "s-fe-2026-gp700",
+        "s-telenor-spectrum"
+      ]
+    },
+    "treatment": "Expiry year 2039 from the operator filing; the exact end date is not used because no public primary source was found."
+  },
+  {
+    "id": "d-tt700-date",
+    "topic": "Date of Teletalk's 700 MHz allocation",
+    "sideA": {
+      "claim": "May 2026: Teletalk is set to receive 10 MHz of 700 MHz.",
+      "sources": [
+        "s-pa-2026-tt700"
+      ]
+    },
+    "sideB": {
+      "claim": "August 2026: BTRC approved the allocation, 723-733 paired with 778-788 MHz.",
+      "sources": [
+        "s-fe-2026-tt700"
+      ]
+    },
+    "treatment": "Event dated 2026-08-15 (approval as reported); the May report is read as the decision in principle."
+  },
+  {
+    "id": "d-900ext-blocks",
+    "topic": "Extended 900 MHz block plan",
+    "sideA": {
+      "claim": "Proposal: two blocks, 3.4 MHz (885-888.4 / 930-933.4) at Tk 2.14bn/MHz and 5 MHz (880-885 / 925-930) at Tk 1.78bn/MHz.",
+      "sources": [
+        "s-dvt-2026-900prop"
+      ]
+    },
+    "sideB": {
+      "claim": "Auction instructions: seven blocks, one of 2.4 MHz and six of 1 MHz; Tk 2.14bn/MHz for the first two blocks, Tk 1.78bn for the other five.",
+      "sources": [
+        "s-fe-2026-900ext"
+      ]
+    },
+    "treatment": "Follows side B (later, quotes the published instructions). Only the overall 880-888.4 / 925-933.4 range is used as a position."
+  },
+  {
+    "id": "d-robi-900-block",
+    "topic": "Robi's 900 MHz position",
+    "sideA": {
+      "claim": "Robi holds 9 MHz at 900 MHz.",
+      "sources": [
+        "s-tbs-2025-900",
+        "s-pa-2018-holdings"
+      ]
+    },
+    "sideB": {
+      "claim": "The only visible Robi 900 MHz licence row in a third-party database is a 1.6 MHz block; other rows are hidden.",
+      "sources": [
+        "s-st-bgd"
+      ]
+    },
+    "treatment": "Robi's 900 MHz position stays not-public: a position is shown only when it covers the whole holding."
+  },
+  {
+    "id": "d-positions-third-party",
+    "topic": "Block positions: press reports and a third-party database vs primary documents",
+    "sideA": {
+      "claim": "Press reports of BTRC decisions give Teletalk 700 MHz at 723-733 / 778-788 MHz and the extended 900 auction range 880-888.4 / 925-933.4 MHz.",
+      "sources": [
+        "s-fe-2026-tt700",
+        "s-fe-2026-900ext"
+      ]
+    },
+    "sideB": {
+      "claim": "A third-party database citing BTRC lists block edges for more holdings, including Grameenphone 700 MHz, the unallocated 700 MHz block and Teletalk 900 MHz; its Teletalk 700 MHz block agrees with the press report.",
+      "sources": [
+        "s-st-bgd"
+      ]
+    },
+    "treatment": "Owner rule: positions come from BTRC documents or operator filings, or from press reports that state frequencies from a BTRC document. The Teletalk 700 MHz block and the extended-900 range are shown from those press reports (BTRC primary not reachable). Edges known only from the third-party database are not shown anywhere in the dataset."
+  },
+  {
+    "id": "d-2022-unsold-band",
+    "topic": "2022 auction: which band the 30 MHz unsold was in",
+    "sideA": {
+      "claim": "BSS reports that 220 MHz of the 2300 and 2600 MHz bands was offered, 190 MHz was sold and 30 MHz was unsold, without naming the band of the unsold part.",
+      "sources": [
+        "s-bss-2022-auction"
+      ]
+    },
+    "sideB": {
+      "claim": "The 2300 MHz band is 100 MHz wide and only 70 MHz of it is recorded as sold (Banglalink 40, Teletalk 30), which is consistent with the unsold 30 MHz being in 2300 MHz; the per-band offer is not stated in the source.",
+      "sources": [
+        "s-bss-2022-auction"
+      ]
+    },
+    "treatment": "Recorded as an unassigned 30 MHz holding in 2300 MHz, graded D (derived placement). Any other gap between a band width and the recorded holdings (1800 and 2600 MHz) is shown as not recorded as offered or held, never as unassigned."
+  }
+]

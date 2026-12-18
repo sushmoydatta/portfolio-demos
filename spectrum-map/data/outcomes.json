@@ -1,0 +1,314 @@
+[
+  {
+    "id": "btrc-2026-07-lte-dl-gp",
+    "metric": "lte_dl_mbps",
+    "operator": "gp",
+    "value": 8.2264,
+    "unit": "Mbps",
+    "period": "2026-07",
+    "publisher": "BTRC",
+    "method": "as reported by FE from BTRC's QoS report, monthly (operator-submitted data reviewed by BTRC)",
+    "sources": [
+      "s-fe-btrc-qos-2026-07"
+    ]
+  },
+  {
+    "id": "btrc-2026-07-lte-dl-robi",
+    "metric": "lte_dl_mbps",
+    "operator": "robi",
+    "value": 6.8477,
+    "unit": "Mbps",
+    "period": "2026-07",
+    "publisher": "BTRC",
+    "method": "as reported by FE from BTRC's QoS report, monthly (operator-submitted data reviewed by BTRC)",
+    "sources": [
+      "s-fe-btrc-qos-2026-07"
+    ]
+  },
+  {
+    "id": "btrc-2026-07-lte-dl-bl",
+    "metric": "lte_dl_mbps",
+    "operator": "bl",
+    "value": 8.607,
+    "unit": "Mbps",
+    "period": "2026-07",
+    "publisher": "BTRC",
+    "method": "as reported by FE from BTRC's QoS report, monthly (operator-submitted data reviewed by BTRC)",
+    "sources": [
+      "s-fe-btrc-qos-2026-07"
+    ]
+  },
+  {
+    "id": "btrc-2026-07-lte-dl-tt",
+    "metric": "lte_dl_mbps",
+    "operator": "tt",
+    "value": null,
+    "unit": "Mbps",
+    "period": "2026-07",
+    "publisher": "BTRC",
+    "method": "as reported by FE from BTRC's QoS report, monthly (operator-submitted data reviewed by BTRC)",
+    "sources": [
+      "s-fe-btrc-qos-2026-07"
+    ]
+  },
+  {
+    "id": "btrc-2026-07-2g-drop-gp",
+    "metric": "drop_2g_pct",
+    "operator": "gp",
+    "value": 0.3298,
+    "unit": "%",
+    "period": "2026-07",
+    "publisher": "BTRC",
+    "method": "as reported by FE from BTRC's QoS report, monthly (operator-submitted data reviewed by BTRC)",
+    "sources": [
+      "s-fe-btrc-qos-2026-07"
+    ]
+  },
+  {
+    "id": "btrc-2026-07-2g-drop-robi",
+    "metric": "drop_2g_pct",
+    "operator": "robi",
+    "value": 0.2405,
+    "unit": "%",
+    "period": "2026-07",
+    "publisher": "BTRC",
+    "method": "as reported by FE from BTRC's QoS report, monthly (operator-submitted data reviewed by BTRC)",
+    "sources": [
+      "s-fe-btrc-qos-2026-07"
+    ]
+  },
+  {
+    "id": "btrc-2026-07-2g-drop-bl",
+    "metric": "drop_2g_pct",
+    "operator": "bl",
+    "value": 0.3566,
+    "unit": "%",
+    "period": "2026-07",
+    "publisher": "BTRC",
+    "method": "as reported by FE from BTRC's QoS report, monthly (operator-submitted data reviewed by BTRC)",
+    "sources": [
+      "s-fe-btrc-qos-2026-07"
+    ]
+  },
+  {
+    "id": "btrc-2026-07-2g-drop-tt",
+    "metric": "drop_2g_pct",
+    "operator": "tt",
+    "value": null,
+    "unit": "%",
+    "period": "2026-07",
+    "publisher": "BTRC",
+    "method": "as reported by FE from BTRC's QoS report, monthly (operator-submitted data reviewed by BTRC)",
+    "sources": [
+      "s-fe-btrc-qos-2026-07"
+    ]
+  },
+  {
+    "id": "btrc-2026-07-volte-drop-gp",
+    "metric": "drop_volte_pct",
+    "operator": "gp",
+    "value": 0.3814,
+    "unit": "%",
+    "period": "2026-07",
+    "publisher": "BTRC",
+    "method": "as reported by FE from BTRC's QoS report, monthly (operator-submitted data reviewed by BTRC)",
+    "sources": [
+      "s-fe-btrc-qos-2026-07"
+    ]
+  },
+  {
+    "id": "btrc-2026-07-volte-drop-robi",
+    "metric": "drop_volte_pct",
+    "operator": "robi",
+    "value": 0.1348,
+    "unit": "%",
+    "period": "2026-07",
+    "publisher": "BTRC",
+    "method": "as reported by FE from BTRC's QoS report, monthly (operator-submitted data reviewed by BTRC)",
+    "sources": [
+      "s-fe-btrc-qos-2026-07"
+    ]
+  },
+  {
+    "id": "btrc-2026-07-volte-drop-bl",
+    "metric": "drop_volte_pct",
+    "operator": "bl",
+    "value": 0.0732,
+    "unit": "%",
+    "period": "2026-07",
+    "publisher": "BTRC",
+    "method": "as reported by FE from BTRC's QoS report, monthly (operator-submitted data reviewed by BTRC)",
+    "sources": [
+      "s-fe-btrc-qos-2026-07"
+    ]
+  },
+  {
+    "id": "btrc-2026-07-volte-drop-tt",
+    "metric": "drop_volte_pct",
+    "operator": "tt",
+    "value": null,
+    "unit": "%",
+    "period": "2026-07",
+    "publisher": "BTRC",
+    "method": "as reported by FE from BTRC's QoS report, monthly (operator-submitted data reviewed by BTRC)",
+    "sources": [
+      "s-fe-btrc-qos-2026-07"
+    ]
+  },
+  {
+    "id": "ookla-2026-h1-all-dl-gp",
+    "metric": "all_dl_mbps",
+    "operator": "gp",
+    "value": null,
+    "unit": "Mbps",
+    "period": "2026-H1",
+    "publisher": "Ookla",
+    "method": "Ookla Speedtest consumer-initiated tests, median, all technologies",
+    "sources": [
+      "s-bss-ookla-h1-2026"
+    ]
+  },
+  {
+    "id": "ookla-2026-h1-all-dl-robi",
+    "metric": "all_dl_mbps",
+    "operator": "robi",
+    "value": 33.48,
+    "unit": "Mbps",
+    "period": "2026-H1",
+    "publisher": "Ookla",
+    "method": "Ookla Speedtest consumer-initiated tests, median, all technologies",
+    "sources": [
+      "s-bss-ookla-h1-2026"
+    ]
+  },
+  {
+    "id": "ookla-2026-h1-all-dl-bl",
+    "metric": "all_dl_mbps",
+    "operator": "bl",
+    "value": 31.05,
+    "unit": "Mbps",
+    "period": "2026-H1",
+    "publisher": "Ookla",
+    "method": "Ookla Speedtest consumer-initiated tests, median, all technologies",
+    "sources": [
+      "s-bss-ookla-h1-2026"
+    ]
+  },
+  {
+    "id": "ookla-2026-h1-all-dl-tt",
+    "metric": "all_dl_mbps",
+    "operator": "tt",
+    "value": null,
+    "unit": "Mbps",
+    "period": "2026-H1",
+    "publisher": "Ookla",
+    "method": "Ookla Speedtest consumer-initiated tests, median, all technologies",
+    "sources": [
+      "s-bss-ookla-h1-2026"
+    ]
+  },
+  {
+    "id": "ookla-2026-h1-nr-dl-gp",
+    "metric": "nr_dl_mbps",
+    "operator": "gp",
+    "value": null,
+    "unit": "Mbps",
+    "period": "2026-H1",
+    "publisher": "Ookla",
+    "method": "Ookla Speedtest consumer-initiated tests, median, 5G",
+    "sources": [
+      "s-bss-ookla-h1-2026"
+    ]
+  },
+  {
+    "id": "ookla-2026-h1-nr-dl-robi",
+    "metric": "nr_dl_mbps",
+    "operator": "robi",
+    "value": 194.91,
+    "unit": "Mbps",
+    "period": "2026-H1",
+    "publisher": "Ookla",
+    "method": "Ookla Speedtest consumer-initiated tests, median, 5G",
+    "sources": [
+      "s-bss-ookla-h1-2026"
+    ]
+  },
+  {
+    "id": "ookla-2026-h1-nr-dl-bl",
+    "metric": "nr_dl_mbps",
+    "operator": "bl",
+    "value": null,
+    "unit": "Mbps",
+    "period": "2026-H1",
+    "publisher": "Ookla",
+    "method": "Ookla Speedtest consumer-initiated tests, median, 5G",
+    "sources": [
+      "s-bss-ookla-h1-2026"
+    ]
+  },
+  {
+    "id": "ookla-2026-h1-nr-dl-tt",
+    "metric": "nr_dl_mbps",
+    "operator": "tt",
+    "value": null,
+    "unit": "Mbps",
+    "period": "2026-H1",
+    "publisher": "Ookla",
+    "method": "Ookla Speedtest consumer-initiated tests, median, 5G",
+    "sources": [
+      "s-bss-ookla-h1-2026"
+    ]
+  },
+  {
+    "id": "opensignal-2026-01-all-dl-gp",
+    "metric": "all_dl_mbps",
+    "operator": "gp",
+    "value": 25.3,
+    "unit": "Mbps",
+    "period": "2025-10-01/2025-12-29",
+    "publisher": "Opensignal",
+    "method": "Opensignal crowdsourced measurements, Download Speed Experience (average, all technologies)",
+    "sources": [
+      "s-opensignal-2026-01"
+    ]
+  },
+  {
+    "id": "opensignal-2026-01-all-dl-robi",
+    "metric": "all_dl_mbps",
+    "operator": "robi",
+    "value": 20.6,
+    "unit": "Mbps",
+    "period": "2025-10-01/2025-12-29",
+    "publisher": "Opensignal",
+    "method": "Opensignal crowdsourced measurements, Download Speed Experience (average, all technologies)",
+    "sources": [
+      "s-opensignal-2026-01"
+    ]
+  },
+  {
+    "id": "opensignal-2026-01-all-dl-bl",
+    "metric": "all_dl_mbps",
+    "operator": "bl",
+    "value": 25.4,
+    "unit": "Mbps",
+    "period": "2025-10-01/2025-12-29",
+    "publisher": "Opensignal",
+    "method": "Opensignal crowdsourced measurements, Download Speed Experience (average, all technologies)",
+    "sources": [
+      "s-opensignal-2026-01"
+    ]
+  },
+  {
+    "id": "opensignal-2026-01-all-dl-tt",
+    "metric": "all_dl_mbps",
+    "operator": "tt",
+    "value": 15.6,
+    "unit": "Mbps",
+    "period": "2025-10-01/2025-12-29",
+    "publisher": "Opensignal",
+    "method": "Opensignal crowdsourced measurements, Download Speed Experience (average, all technologies)",
+    "sources": [
+      "s-opensignal-2026-01"
+    ]
+  }
+]

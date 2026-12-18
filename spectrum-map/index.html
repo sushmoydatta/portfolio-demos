@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spectrum Planner — Bangladesh</title>
+<meta name="description" content="Spectrum planning tool for Bangladesh's four mobile operators, built on cited public data. Rebuilt and extended from an original dashboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Serif:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* shell-only layout; the theme tokens live in styles.css */
+.masthead { border: 2px solid var(--ink); padding: 10px 14px; margin: 0 0 12px; background: var(--paper); }
+.mast-top { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: space-between; }
+.mast-top h1 { margin: 0; font-size: 1.25rem; }
+.mast-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.badge { font: 600 11px var(--font-mono); letter-spacing: .1em; text-transform: uppercase; border: 1px solid var(--ink); padding: 2px 7px; }
+.navgroups { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 10px; }
+.navgroup { min-width: 0; max-width: 100%; }
+.navgroup .tabs { margin: 0; }
+.navgroup-label { font: 600 11px var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); display: block; margin-bottom: 2px; }
+.save-ind { font: 11px var(--font-mono); color: var(--ink-soft); }
+.src-ref { font: 11px var(--font-mono); margin-right: 2px; }
+.src-missing { color: var(--stamp-red); }
+#view .sheet-head p { margin: 0; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 6px 8px; margin-top: 10px; align-items: center; }
+.toolbar a.btn { text-decoration: none; display: inline-block; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="masthead">
+    <div class="mast-top">
+      <h1>Spectrum Planner — Bangladesh</h1>
+      <div class="mast-tools">
+        <span class="badge">Rebuilt and extended</span>
+        <span class="stamp" id="rev-stamp">…</span>
+        <span class="save-ind" id="save-ind" aria-live="polite"></span>
+        <a href="https://sushmoydatta.github.io/">← Portfolio</a>
+      </div>
+    </div>
+    <nav class="navgroups" id="nav" aria-label="Views"></nav>
+    <div class="toolbar" role="toolbar" aria-label="Tools">
+      <a class="btn btn-primary" id="present-link" href="#/present?step=1">Present</a>
+      <div class="menu" data-menu>
+        <button type="button" class="btn" id="menu-data-btn" aria-expanded="false" aria-controls="menu-data">Data</button>
+        <div class="menu-list" id="menu-data" hidden>
+          <button type="button" class="btn" id="import-btn">Import data</button>
+          <button type="button" class="btn" id="template-btn">Download data template</button>
+        </div>
+      </div>
+      <div class="menu menu--end" data-menu>
+        <button type="button" class="btn" id="menu-print-btn" aria-expanded="false" aria-controls="menu-print">Print</button>
+        <div class="menu-list" id="menu-print" hidden>
+          <button type="button" class="btn" id="print-btn">This sheet</button>
+          <button type="button" class="btn" id="print-summary-btn">Summary pack</button>
+          <button type="button" class="btn" id="print-all-btn">Full pack (all sheets)</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="vh" id="live-note" role="status" aria-live="polite"></div>
+  <div id="banners"></div>
+  <main id="view"><p>Loading…</p></main>
+  <div id="print-pack" aria-hidden="true"></div>
+</div>
+<dialog id="import-dlg" aria-labelledby="imp-h">
+  <h2 id="imp-h">Import data</h2>
+  <p>Look at your own spectrum data in this planner. The file is read in your browser only: it is <strong>never uploaded and never stored</strong>. Closing the tab, or choosing Return to public data, discards it. Maximum file size 2 MB, JSON only, up to 5000 holdings. Imported data is never saved, so the unsaved-changes warning is off while it is loaded.</p>
+  <p class="field-hint">The file needs the lists <code>bands</code>, <code>operators</code>, <code>holdings</code>, <code>rules</code>, <code>events</code> and <code>sources</code>, with every holding citing a source id. Optional parts you leave out (<code>meta</code>, <code>discrepancies</code>, <code>outcomes</code>, <code>reference</code>) fall back to the public baseline, or are empty. Every holding must name an operator listed in the file. Operators are matched by the ids in the template; the sheets draw only gp, robi, bl and tt, so holdings of other operators are counted in a notice but not drawn, and some briefing steps need the public operator ids and rules (without them the scenario and carrier steps drop out). Source links must start with http:// or https://. Nothing is changed unless the whole file passes the checks. <button type="button" class="btn" id="imp-template">Download data template</button></p>
+  <label for="imp-file">JSON file</label>
+  <input type="file" id="imp-file" accept=".json,application/json">
+  <div id="imp-result" role="status" aria-live="polite"></div>
+  <div class="studio-actions"><button type="button" class="btn" id="imp-close">Close</button></div>
+</dialog>
+<noscript><div class="page"><div class="notice notice--error">This tool needs JavaScript. It runs entirely in your browser, with no server and no sign-in.</div></div></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

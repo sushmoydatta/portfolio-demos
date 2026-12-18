@@ -1,0 +1,23 @@
+[
+  {"id": "r-2018-base-1800", "kind": "basePrice", "band": "1800", "value": 30, "unit": "USD million per MHz (floor)", "validFrom": "2018-02-13", "sources": ["s-xinhua-2018-auction"]},
+  {"id": "r-2018-base-2100", "kind": "basePrice", "band": "2100", "value": 27, "unit": "USD million per MHz (floor)", "validFrom": "2018-02-13", "sources": ["s-xinhua-2018-auction"]},
+  {"id": "r-2021-base-1800", "kind": "basePrice", "band": "1800", "value": 31, "unit": "USD million per MHz", "validFrom": "2021-03-08", "sources": ["s-ds-2021-auction"]},
+  {"id": "r-2021-base-2100", "kind": "basePrice", "band": "2100", "value": 27, "unit": "USD million per MHz", "validFrom": "2021-03-08", "sources": ["s-ds-2021-auction"]},
+  {"id": "r-2026-cap-700", "kind": "cap", "band": "700", "value": 10, "unit": "MHz per operator (cut from 15)", "validFrom": "2026-01-06", "sources": ["s-ds-2026-cap", "s-ds-2026-robi700"]},
+  {"id": "r-2026-base-700", "kind": "basePrice", "band": "700", "value": 237, "unit": "BDT crore per MHz (15-year licence; cut from 263)", "validFrom": "2026-01-06", "sources": ["s-ds-2026-cap"]},
+  {"id": "r-2026-base-900ext-a", "kind": "basePrice", "band": "900", "value": 214, "unit": "BDT crore per MHz (extended 900, first two blocks)", "sources": ["s-fe-2026-900ext"]},
+  {"id": "r-2026-base-900ext-b", "kind": "basePrice", "band": "900", "value": 178, "unit": "BDT crore per MHz (extended 900, other five blocks)", "sources": ["s-fe-2026-900ext"]},
+  {"id": "r-2026-cap-900ext", "kind": "cap", "band": "900", "value": 2, "unit": "blocks per bidder in phase 1 (no limit in phase 2)", "blocksMHz": [2.4, 1, 1, 1, 1, 1, 1], "sources": ["s-fe-2026-900ext"]},
+  {"id": "r-renewal-prev-900", "kind": "renewalPrice", "band": "900", "value": 195, "unit": "BDT crore per MHz (previous licence period)", "validTo": "2026-11-10", "sources": ["s-ds-2026-renewal"]},
+  {"id": "r-renewal-prev-1800", "kind": "renewalPrice", "band": "1800", "value": 162.8, "unit": "BDT crore per MHz (previous licence period)", "validTo": "2026-11-10", "sources": ["s-ds-2026-renewal"]},
+  {"id": "r-renewal-prev-2100", "kind": "renewalPrice", "band": "2100", "value": 141.4, "unit": "BDT crore per MHz (previous licence period)", "validTo": "2026-11-10", "sources": ["s-ds-2026-renewal"]},
+  {"id": "r-renewal-prop-900", "kind": "renewalPrice", "band": "900", "value": 316, "unit": "BDT crore per MHz (BTRC proposal, 20 years; not final)", "sources": ["s-ds-2026-renewal"]},
+  {"id": "r-renewal-prop-1800", "kind": "renewalPrice", "band": "1800", "value": 264, "unit": "BDT crore per MHz (BTRC proposal, 20 years; not final)", "sources": ["s-ds-2026-renewal"]},
+  {"id": "r-renewal-prop-2100", "kind": "renewalPrice", "band": "2100", "value": 229, "unit": "BDT crore per MHz (BTRC proposal, 20 years; not final)", "sources": ["s-ds-2026-renewal"]},
+  {"id": "r-expiry-900", "kind": "licenceExpiry", "band": "900", "value": "2026-11-10", "unit": "date", "sources": ["s-ds-2026-renewal"]},
+  {"id": "r-expiry-1800", "kind": "licenceExpiry", "band": "1800", "value": "2026-11-10", "unit": "date", "sources": ["s-ds-2026-renewal"]},
+  {"id": "r-expiry-2100", "kind": "licenceExpiry", "band": "2100", "value": "2026-11-10", "unit": "date", "sources": ["s-ds-2026-renewal"]},
+  {"id": "r-expiry-900ext", "kind": "licenceExpiry", "band": "900", "value": "2030-12-19", "unit": "date (extended 900 assignments)", "sources": ["s-fe-2026-900ext"]},
+  {"id": "r-expiry-700-gp", "kind": "licenceExpiry", "band": "700", "value": "2039", "unit": "year (Grameenphone 700 MHz licence)", "sources": ["s-telenor-spectrum"]},
+  {"id": "r-expiry-2600-gp", "kind": "licenceExpiry", "band": "2600", "value": "2033", "unit": "year (Grameenphone 2.6 GHz licences)", "sources": ["s-telenor-spectrum"]}
+]
